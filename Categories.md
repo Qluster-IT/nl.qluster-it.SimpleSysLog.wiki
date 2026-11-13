@@ -35,7 +35,6 @@ the source of a message and is separate from the **group/App** label.
 Values `16`–`23` are Syslog's `Local0`–`Local7` facilities on the wire. Simple
 (Sys) Log labels them with these Homey-oriented categories.
 
-The grouped log actions offer all 24 values. The **A log is generated** trigger
-and the Syslog client device action currently offer values `0`–`22`; they do
-not offer **Variable** (`23`). For numeric values and severity levels, see the
-[API reference](API) and [Severity levels](Severities).
+The grouped log actions, **A log is generated** trigger and Syslog client
+device action offer all 24 values. For numeric values and severity levels, see
+the [API reference](API) and [Severity levels](Severities).
