@@ -1,0 +1,105 @@
+# Simple (Sys) Log API
+
+[Home](Home) · [Flow actions](Flow-Actions) · [App settings](App-Settings)
+
+Use Homey's app API to read, query, add or clear log entries. The app ID is
+`nl.nielsdeklerk.log`. HomeyScript and other Homey apps should call the app
+through Homey's API rather than relying on a direct network URL. See
+[Homey's Web API guide](https://apps.developer.homey.app/advanced/web-api).
+
+## Calling from HomeyScript
+
+Homey's API returns parsed responses:
+
+```javascript
+const app = await Homey.apps.getApp({ id: 'nl.nielsdeklerk.log' });
+const result = await app.get({ path: '/' });
+console.log(result.logs);
+```
+
+Add a message:
+
+```javascript
+const app = await Homey.apps.getApp({ id: 'nl.nielsdeklerk.log' });
+await app.put({
+  path: '/addlog/',
+  body: {
+    log: 'Door opened',
+    group: 'Entry',
+    severity: 6,
+    facility: 16,
+    hostname: 'Homey'
+  }
+});
+```
+
+## Endpoints
+
+Paths are relative to the app API.
+
+| Method | Path | Operation |
+| --- | --- | --- |
+| `GET` | `/` | Get log entries. The response is limited to about 900 KB. |
+| `POST` | `/` | Query log entries with filters and paging. |
+| `PUT` | `/addlog/` | Add a log entry. |
+| `GET` | `/clearlog/` | Clear the complete log. This is destructive. |
+| `GET` | `/getlogdownloadurl/:returnType` | Create a temporary download for `csv`, `xlsx` or `json`. |
+
+A basic query response contains a `logs` array and, when available, a `count`.
+Each entry can include `timestamp`, `message`, `app`, `severity`, `facility`
+and `hostname`. The `app` field corresponds to the Flow action's group.
+
+## Add a log entry
+
+Send JSON to `PUT /addlog/` with a non-empty `log` field:
+
+```json
+{
+  "log": "Door opened",
+  "group": "Entry",
+  "severity": 6,
+  "facility": 16,
+  "hostname": "Homey",
+  "timestamp": "2026-11-13T12:00:00.000Z"
+}
+```
+
+`group`, `severity`, `facility`, `hostname` and `timestamp` are optional.
+Omitting the timestamp records the current time. Use the numeric severity and
+facility values offered by the Flow cards. A group name is limited to 100
+characters.
+
+## Query the log
+
+`POST /` accepts filters, paging and output options. Common fields are:
+
+| Field | Meaning |
+| --- | --- |
+| `app` | Match an app/group name |
+| `message` | Match message text |
+| `severity`, `facility` | Filter by numeric value |
+| `hostname` | Match a hostname |
+| `timestamp_fromUTC`, `timestamp_toUTC` | Restrict the timestamp range |
+| `skip`, `take` | Select a page |
+| `timestampFormat` | Add a formatted timestamp field to each entry |
+| `returnType` | Return `json`, `json_base64`, `csv`, `csv_base64`, `xlsx` or `xlsx_base64` |
+
+For example, request the first 100 entries for a group:
+
+```javascript
+const app = await Homey.apps.getApp({ id: 'nl.nielsdeklerk.log' });
+const result = await app.post({
+  path: '/',
+  body: { app: 'Entry', skip: 0, take: 100 }
+});
+console.log(result.logs);
+```
+
+`GET /clearlog/` removes existing entries and the app then records a
+confirmation entry. Treat the endpoint as a destructive operation even though
+it uses `GET`.
+
+The download endpoint returns a temporary download reference. The app settings
+view handles the associated ready event; for most integrations, the
+[Flow export action](Flow-Actions) or a `POST /` query with `returnType` is
+simpler. Base64 output is encoded, not encrypted.
