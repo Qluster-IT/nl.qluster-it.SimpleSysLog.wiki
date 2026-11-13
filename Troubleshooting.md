@@ -50,9 +50,9 @@ Automatic retention is checked once a day, shortly after the storage day
 changes, with a catch-up check at startup and when file storage becomes ready.
 Expired daily files can remain until the next check. Set **Number of days to
 keep the log** to a positive value, or leave it empty to turn automatic cleanup off.
-The manual cleanup Flow action still runs immediately. Do not
-confuse this setting with the Flow action for clearing older entries: that
-action treats `0` as a request to clear the whole log.
+The manual cleanup Flow action still runs immediately and requires at least
+**1 day**. It rejects `0` without deleting anything. To remove everything,
+use the separate **Clear the whole Log** action.
 
 ## A Syslog client cannot send a message
 

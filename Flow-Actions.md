@@ -36,8 +36,10 @@ tokens. The **App/group** fields on grouped actions also support BLL. See
 | **Clear the whole Log** | Removes all existing log entries. |
 | **Clear log data older than (Days)** | Removes entries older than the supplied number of days. |
 
-Clearing the log is destructive. For the age-based action, use a positive
-number of days; a value of `0` is treated like clearing the whole log.
+Clearing the log is destructive. The age-based action requires at least
+**1 day**, including values supplied by tokens. Zero, negative values, and
+invalid numbers fail without deleting anything. Use **Clear the whole Log**
+to delete everything.
 After a full clear, the app writes a confirmation entry, so the log may
 immediately show one new row.
 
