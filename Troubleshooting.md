@@ -40,7 +40,7 @@ if you need the full grid, filters and export settings; see
 ## A BLL expression appears literally
 
 BLL-coded fields need Better Logic Library to be installed and available. Check
-that the Flow message or export filename field is marked `* BLL supported`.
+that the Flow or export field is marked `* BLL supported`.
 Without BLL, expressions are left unchanged; ordinary text and Flow tokens
 still work. See [BLL coding](BLL-Coding) for syntax and examples.
 

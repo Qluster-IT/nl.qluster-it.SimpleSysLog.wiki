@@ -59,9 +59,9 @@ For an in-Homey automation, the Flow cards are usually the simplest way to
 record or retrieve data. Scripts and other Homey apps can use the
 [app API](API).
 
-Message fields marked `* BLL supported` can optionally include BLL expressions.
+Fields marked `* BLL supported` can optionally include BLL expressions.
 Ordinary text and inserted Flow tokens do not require BLL. See
-[BLL coding](BLL-Coding) for examples.
+[BLL coding](BLL-Coding) for supported fields and examples.
 
 To exchange messages with other Syslog systems, pair a Syslog client to send
 messages out or a Syslog server to receive messages. See

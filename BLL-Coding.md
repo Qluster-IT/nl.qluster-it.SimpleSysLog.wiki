@@ -7,12 +7,15 @@ fields. It is optional: ordinary text and Homey Flow tokens work without BLL.
 
 ## Where BLL coding works
 
-- The **Message** field on Simple (Sys) Log's log and Timeline Flow actions
-  marked `* BLL supported`.
+- The **Message** fields on the app's logging and Timeline Flow actions marked
+  `* BLL supported`.
+- The **App/group** fields on the grouped logging and Timeline-and-log actions.
+- The **Message** and optional **App/group** fields on the Syslog client device
+  action.
 - The Excel, CSV and JSON export filename fields in the settings panel.
 
-Other text fields are not automatically decoded. In particular, use plain text
-or Flow tokens in the Syslog client device action unless its field is explicitly
+The **App/group** filter on the **A log is generated** trigger is not
+BLL-supported. Other text fields are not automatically decoded unless they are
 marked as BLL-supported.
 
 ## Expression format
@@ -30,6 +33,15 @@ Door opened on {[date("dddd")]}.
 The date expression is replaced with the current weekday; the rest of the
 message stays as written.
 
+The grouped logging actions and Syslog client action can also generate a group
+or application name dynamically:
+
+```text
+Sensor-{[date('yyyy-MM-dd')]}
+```
+
+In the Syslog client action, this value is used as the Syslog application name.
+
 Export filenames can use the same format. For example:
 
 ```text
@@ -46,8 +58,8 @@ token picker. BLL expressions can be part of the same text as those tokens.
 
 BLL must be installed and available to Homey for expressions to be evaluated.
 If it is unavailable, the app leaves the expression text unchanged; a coded
-filename or message may therefore retain the `{[...]}` text. Plain text and
-Flow tokens continue to work without BLL.
+filename, message or group may therefore retain the `{[...]}` text. Plain text
+and Flow tokens continue to work without BLL.
 
 If an expression is not evaluated:
 
