@@ -10,6 +10,7 @@ filter and export the log from the app settings.
 | Use Simple (Sys) Log in Flows | [Flows](Flows) |
 | Send messages to or receive messages from Syslog systems | [Syslog devices](Devices) |
 | Look up severity levels or categories | [Severity levels](Severities) · [Categories](Categories) |
+| Use dynamic text or export filenames with BLL | [BLL coding](BLL-Coding) |
 | Review, filter, export or retain log entries | [App settings](App-Settings) |
 | Read or write log entries from a script or another app | [API reference](API) |
 | Fix a logging or settings issue | [Troubleshooting](Troubleshooting) |
@@ -38,6 +39,7 @@ app's logging actions; see [Getting started](Getting-Started).
 Better Logic Library (BLL) is optional for basic logging. Without its settings
 assets, the app still provides a simpler log view and basic controls. Installing
 BLL enables the full settings interface and BLL-coded text fields. You can use
-ordinary text and Homey Flow tokens without making BLL a prerequisite.
+ordinary text and Homey Flow tokens without making BLL a prerequisite. See
+[BLL coding](BLL-Coding) for supported fields and examples.
 
 > Flow card names may be translated in Homey and can vary between app versions.

@@ -26,7 +26,7 @@ need to filter by group, severity or category later. See the full
 
 Message fields accept text and Flow tokens. BLL-coded expressions are supported
 where the card indicates BLL support; BLL is not needed for ordinary text or
-tokens.
+tokens. See [BLL coding](BLL-Coding) for supported fields and examples.
 
 ## Clear entries
 

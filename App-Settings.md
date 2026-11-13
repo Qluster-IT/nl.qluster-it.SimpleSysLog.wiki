@@ -16,8 +16,9 @@ interface, entries appear in a grid with these columns:
 
 The grid opens with the newest entries first and shows 50 entries per page by
 default. Choose 10, 15, 20, 25, 50, 75, 100 or 250 entries per page. Resize or
-move columns to suit the screen; use the grid menu's **Save columns** option to
-preserve the layout.
+move columns to suit the screen. The grid menu's **Save columns** option stores
+the current column order and filter state for the next visit. Column widths
+return to their default size.
 
 ### Filter the view
 
@@ -34,8 +35,9 @@ Clear a filter to show entries that it was hiding.
 
 The grid menu offers **Refresh Log**, **Auto refresh**, and **Show hints**.
 Auto-refresh is enabled by default and adds new entries as they arrive. Turn it
-off when you prefer to refresh manually. The rotate icon turns the view by
-90 degrees for a different screen orientation.
+off when you prefer to refresh manually. **Show hints** reopens the overlay
+with basic grid and orientation guidance. The rotate icon turns the view by 90
+degrees for a different screen orientation.
 
 ## Export
 
@@ -49,7 +51,9 @@ local timestamp.
 
 In the settings panel, configure the filename used for each format. The default
 names include a date and time so repeated exports do not overwrite one another.
-BLL-coded filenames are optional; plain filenames work too.
+These filenames support optional BLL expressions; plain filenames work too.
+See [BLL coding](BLL-Coding) for examples and the behavior when BLL is
+unavailable.
 
 ## Retention and Timeline
 
@@ -73,5 +77,5 @@ note when it removes old logbooks. See [Flow actions](Flow-Actions) for details.
 Better Logic Library is optional. If its settings assets are unavailable, the
 app retains a simpler log view with basic display controls, refresh, CSV and
 clear-log actions. The full grid, filters and export settings are available
-when the BLL-provided interface assets are present; ordinary Flow logging does
-not require BLL.
+when the BLL-provided interface assets are present. Ordinary Flow logging does
+not require BLL. Log entries are stored in files rather than only in memory.

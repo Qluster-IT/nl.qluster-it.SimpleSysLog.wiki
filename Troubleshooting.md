@@ -37,6 +37,13 @@ The app's basic view remains usable without Better Logic Library. Install BLL
 if you need the full grid, filters and export settings; see
 [App settings](App-Settings).
 
+## A BLL expression appears literally
+
+BLL-coded fields need Better Logic Library to be installed and available. Check
+that the Flow message or export filename field is marked `* BLL supported`.
+Without BLL, expressions are left unchanged; ordinary text and Flow tokens
+still work. See [BLL coding](BLL-Coding) for syntax and examples.
+
 ## Automatic cleanup did not happen immediately
 
 Automatic retention is checked hourly. Set **Number of days to keep the log**

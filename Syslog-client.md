@@ -40,6 +40,10 @@ that message; otherwise it uses the configured **App name**. In RFC 5424 the
 application name is in the message header. With RFC 3164 it is prefixed to the
 message text.
 
+The device action's message field is not marked as BLL-supported. Use plain
+text or Flow tokens there. For BLL expressions in the app's regular logging
+actions, see [BLL coding](BLL-Coding).
+
 The automatic severity setting forwards entries written to Simple (Sys) Log
 with its normal log source. It is separate from sending a message through the
 device Flow action. The local-copy setting does not control automatic

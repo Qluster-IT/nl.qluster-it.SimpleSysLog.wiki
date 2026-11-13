@@ -10,6 +10,7 @@
   - [Syslog server](Syslog-server)
 - [Severity levels](Severities)
 - [Categories](Categories)
+- [BLL coding](BLL-Coding)
 - [App settings](App-Settings)
 - [API reference](API)
 - [Troubleshooting](Troubleshooting)
