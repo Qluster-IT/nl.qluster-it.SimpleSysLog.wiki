@@ -8,4 +8,3 @@ Simple (Sys) Log includes two Syslog device types. Each has a dedicated guide:
 | --- | --- | --- |
 | [Syslog client](Syslog-client) | Homey to another system | Send Flow messages and, optionally, selected Homey log entries to an external Syslog receiver. |
 | [Syslog server](Syslog-server) | Another system to Homey | Listen for Syslog messages and add received entries to the Simple (Sys) Log. |
-
