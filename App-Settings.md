@@ -73,8 +73,12 @@ remote downloads are unavailable, check the File Server settings in BLL.
 In the settings panel:
 
 - **Number of days to keep the log** removes older entries automatically.
-  Leave the field empty to disable automatic cleanup. The app checks for old
-  entries hourly.
+  Leave the field empty to disable automatic cleanup. Cleanup runs once a day,
+  shortly after the storage day changes, and catches up when the app starts.
+  Once file storage is ready, it also checks any existing daily files.
+  File-based retention keeps today and the configured number of preceding
+  calendar days, deleting older daily log files and their indexes together.
+  It does not promise an exact rolling number of hours.
 - **Show group in Timeline** prefixes the group to messages created by the
   grouped Timeline-and-log action.
 - **Debug** is intended for developer diagnostics and can use a lot of memory.

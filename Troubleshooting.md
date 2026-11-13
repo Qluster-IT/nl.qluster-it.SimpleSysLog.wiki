@@ -46,8 +46,11 @@ still work. See [BLL coding](BLL-Coding) for syntax and examples.
 
 ## Automatic cleanup did not happen immediately
 
-Automatic retention is checked hourly. Set **Number of days to keep the log**
-to a positive value, or leave it empty to turn automatic cleanup off. Do not
+Automatic retention is checked once a day, shortly after the storage day
+changes, with a catch-up check at startup and when file storage becomes ready.
+Expired daily files can remain until the next check. Set **Number of days to
+keep the log** to a positive value, or leave it empty to turn automatic cleanup off.
+The manual cleanup Flow action still runs immediately. Do not
 confuse this setting with the Flow action for clearing older entries: that
 action treats `0` as a request to clear the whole log.
 
