@@ -16,9 +16,9 @@ interface, entries appear in a grid with these columns:
 
 The grid opens with the newest entries first and shows 50 entries per page by
 default. Choose 10, 15, 20, 25, 50, 75, 100 or 250 entries per page. Resize or
-move columns to suit the screen. The grid menu's **Save columns** option stores
-the current column order and filter state for the next visit. Column widths
-return to their default size.
+move columns to suit the screen, or use a column menu to hide a column. The
+grid menu's **Save columns** option stores column visibility, order and filter
+state for the next visit. Column widths return to their default size.
 
 ### Filter the view
 
@@ -54,6 +54,11 @@ names include a date and time so repeated exports do not overwrite one another.
 These filenames support optional BLL expressions; plain filenames work too.
 See [BLL coding](BLL-Coding) for examples and the behavior when BLL is
 unavailable.
+
+The full settings interface uses Better Logic Library's file-download service
+to deliver exported files. The [community topic](https://community.homey.app/t/app-pro-simple-sys-log-use-this-app-for-simple-sys-logging/77533)
+notes that remote downloads do not require opening a port on your router. If
+remote downloads are unavailable, check the File Server settings in BLL.
 
 ## Retention and Timeline
 

@@ -8,6 +8,7 @@ filter and export the log from the app settings.
 | --- | --- |
 | Add my first message to the log | [Getting started](Getting-Started) |
 | Use Simple (Sys) Log in Flows | [Flows](Flows) |
+| Automatically add or remove logging cards in Flows | [Flow logging scripts](Flow-Logging-Scripts) |
 | Send messages to or receive messages from Syslog systems | [Syslog devices](Devices) |
 | Look up severity levels or categories | [Severity levels](Severities) · [Categories](Categories) |
 | Use dynamic text or export filenames with BLL | [BLL coding](BLL-Coding) |
@@ -21,6 +22,7 @@ filter and export the log from the app settings.
 - Group entries and attach severity and category (Syslog facility) values.
 - Add a message to the log, Homey's Timeline, or both.
 - Start another Flow when a log entry is generated.
+- Optionally use a [community script](Flow-Logging-Scripts) to add logging to selected Flows.
 - Send selected or routine Homey log entries to an external Syslog receiver.
 - Receive Syslog messages from other devices into the Simple (Sys) Log.
 - Review entries in the app settings, including new entries as they arrive.

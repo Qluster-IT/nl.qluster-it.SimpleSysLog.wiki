@@ -5,6 +5,7 @@
 - [Flows](Flows)
   - [Triggers](Flow-Triggers)
   - [Actions](Flow-Actions)
+- [Flow logging scripts](Flow-Logging-Scripts)
 - [Syslog devices](Devices)
   - [Syslog client](Syslog-client)
   - [Syslog server](Syslog-server)

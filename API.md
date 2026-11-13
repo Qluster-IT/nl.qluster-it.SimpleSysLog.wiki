@@ -6,6 +6,9 @@ Use Homey's app API to read, query, add or clear log entries. The app ID is
 `nl.nielsdeklerk.log`. HomeyScript and other Homey apps should call the app
 through Homey's API rather than relying on a direct network URL. See
 [Homey's Web API guide](https://apps.developer.homey.app/advanced/web-api).
+The [community forum topic](https://community.homey.app/t/app-pro-simple-sys-log-use-this-app-for-simple-sys-logging/77533)
+also includes an earlier API example; use the endpoint paths and response
+details on this page as the current reference.
 
 ## Calling from HomeyScript
 
