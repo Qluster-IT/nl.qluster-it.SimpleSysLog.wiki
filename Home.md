@@ -7,8 +7,7 @@ filter and export the log from the app settings.
 | I want to… | Start here |
 | --- | --- |
 | Add my first message to the log | [Getting started](Getting-Started) |
-| Choose an action for logging, Timeline entries, cleanup or export | [Flow actions](Flow-Actions) |
-| Start a Flow when a matching log entry is added | [Flow triggers](Flow-Triggers) |
+| Use Simple (Sys) Log in Flows | [Flows](Flows) |
 | Review, filter, export or retain log entries | [App settings](App-Settings) |
 | Read or write log entries from a script or another app | [API reference](API) |
 

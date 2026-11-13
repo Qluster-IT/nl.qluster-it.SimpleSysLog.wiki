@@ -1,6 +1,6 @@
 # Flow actions
 
-[Home](Home) · [Getting started](Getting-Started) · [Flow triggers](Flow-Triggers)
+[Home](Home) · [Flows](Flows) · [Triggers](Flow-Triggers) · Actions
 
 Use Simple (Sys) Log actions in a Flow's **Then** section. Card labels may be
 translated in Homey.

@@ -2,7 +2,8 @@
 
 - [Home](Home)
 - [Getting started](Getting-Started)
-- [Flow actions](Flow-Actions)
-- [Flow triggers](Flow-Triggers)
+- [Flows](Flows)
+  - [Triggers](Flow-Triggers)
+  - [Actions](Flow-Actions)
 - [App settings](App-Settings)
 - [API reference](API)

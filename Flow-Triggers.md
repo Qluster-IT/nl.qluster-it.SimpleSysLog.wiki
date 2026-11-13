@@ -1,6 +1,6 @@
 # Flow triggers
 
-[Home](Home) · [Flow actions](Flow-Actions) · [Getting started](Getting-Started)
+[Home](Home) · [Flows](Flows) · Triggers · [Actions](Flow-Actions)
 
 ## A log is generated
 

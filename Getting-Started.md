@@ -1,6 +1,6 @@
 # Getting started
 
-[Home](Home) · [Flow actions](Flow-Actions) · [App settings](App-Settings)
+[Home](Home) · [Flows](Flows) · [App settings](App-Settings)
 
 ## Add your first log entry
 
@@ -50,7 +50,7 @@ card's list.
 
 Open the app settings to filter the log or export it. You can also add Flow
 actions to clear the complete log, clear entries older than a number of days,
-or retrieve the log as a token. See [Flow actions](Flow-Actions) and
+or retrieve the log as a token. See [Flows](Flows) and
 [App settings](App-Settings).
 
 For an in-Homey automation, the Flow cards are usually the simplest way to
