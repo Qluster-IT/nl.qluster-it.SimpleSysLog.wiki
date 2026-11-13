@@ -5,7 +5,13 @@
 Open Simple (Sys) Log's settings in Homey to review the log. With the full
 interface, entries appear in a grid with these columns:
 
-![Schematic of the settings log grid and filters](images/settings-grid.svg)
+![Bundled app-settings screenshot with the log grid and export menu](images/app-settings-screenshot.png)
+
+*The app-bundled screenshot uses Dutch labels; the interface can vary by version.*
+
+![Landscape Homey mobile screenshot from the community forum](images/forum-settings-landscape.jpeg)
+
+*Screenshot shared by the developer in the [community topic](https://community.homey.app/t/app-pro-simple-sys-log-use-this-app-for-simple-sys-logging/77533/2).*
 
 | Column | Contents |
 | --- | --- |
