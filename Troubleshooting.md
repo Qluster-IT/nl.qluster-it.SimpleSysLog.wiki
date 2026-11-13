@@ -43,3 +43,21 @@ Automatic retention is checked hourly. Set **Number of days to keep the log**
 to a positive value, or leave it empty to turn automatic cleanup off. Do not
 confuse this setting with the Flow action for clearing older entries: that
 action treats `0` as a request to clear the whole log.
+
+## A Syslog client cannot send a message
+
+Check that the destination hostname or IP address and port are correct, that
+the receiver is listening, and that both ends use the same TCP or UDP
+transport. Confirm that the receiver accepts the selected RFC 3164 or RFC 5424
+message format. See [Syslog client](Syslog-client).
+
+## The Syslog server does not receive messages
+
+Use the Homey's reachable LAN address and the configured port on the sending
+device. The current server implementation listens over TCP; selecting UDP in
+the device settings does not change its active transport. Ports below 1024 may
+fail because the app may not have permission to bind them; try a port such as
+1514 and configure the sender to match. Also check that received messages have
+a recognizable Syslog header and hostname, and that **Log all received
+Syslogs** is enabled if you expect them to appear in the local log.
+See [Syslog server](Syslog-server) for receiver configuration details.

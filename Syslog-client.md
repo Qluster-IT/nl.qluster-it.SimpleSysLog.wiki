@@ -1,0 +1,54 @@
+# Syslog client
+
+[Syslog devices](Devices) · [Home](Home) · [Flow actions](Flow-Actions)
+
+The Syslog client sends Flow messages to an external Syslog receiver. It can
+also forward selected entries written to Simple (Sys) Log.
+
+Pair a **Syslog client** device in Homey, then open its settings. You can pair
+multiple clients, each with its own destination and forwarding threshold.
+
+## Settings
+
+| Setting | Purpose and default |
+| --- | --- |
+| **Server** | Hostname or IP address of the external Syslog receiver. |
+| **Port** | Receiver port; defaults to `514`. |
+| **Transport mode** | `TCP` or `UDP`; defaults to TCP. Match the receiver's transport. |
+| **Use RFC5424** | Off by default, which sends RFC 3164 messages. Turn it on when the receiver expects RFC 5424. |
+| **App name** | Identifies the sending app; defaults to `Homey`. |
+| **Hostname** | Sender hostname. When left blank, the Syslog client library uses its default hostname. |
+| **Log all Syslogs to the default Simple Log** | On by default. Also stores messages sent with the device's Flow action in the local log. |
+| **Log all default Logs to this Syslog from Level** | Defaults to **No**. Select a severity to enable automatic forwarding of Homey log entries at that level and less urgent levels. |
+
+The severity scale runs from `0` (**Emergency**, most urgent) to `7`
+(**Debug**, least urgent). For example, selecting **Warning** sends Warning,
+Notice, Info and Debug entries. **No** disables automatic forwarding; it does
+not disable the device's explicit Flow action.
+
+## Send a Flow message
+
+1. Configure the destination hostname/IP, port, transport and message format.
+2. In a Flow's **Then** section, add **Add Something to the Syslog** and select
+   this client device.
+3. Enter the message. Optionally select a group, severity and facility.
+4. Save the Flow and check the receiver's log. If local copying is enabled,
+   also check Simple (Sys) Log's app settings.
+
+When a group is supplied, the client uses it as the Syslog application name for
+that message; otherwise it uses the configured **App name**. In RFC 5424 the
+application name is in the message header. With RFC 3164 it is prefixed to the
+message text.
+
+The automatic severity setting forwards entries written to Simple (Sys) Log
+with its normal log source. It is separate from sending a message through the
+device Flow action. The local-copy setting does not control automatic
+forwarding.
+
+## Syslog metadata
+
+Severity IDs are `0` Emergency, `1` Alert, `2` Critical, `3` Error, `4`
+Warning, `5` Notice, `6` Info and `7` Debug. The Flow action's facility
+dropdown provides the standard Syslog facilities and Homey-oriented labels
+such as Flow, Device, App and Scene. These values determine Syslog priority;
+they are separate from the group/App label.

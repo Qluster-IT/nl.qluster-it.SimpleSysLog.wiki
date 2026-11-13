@@ -12,7 +12,7 @@ currently provides these two card groups:
 | Group | Use it to |
 | --- | --- |
 | [Triggers](Flow-Triggers) | Start a Flow when a log entry matching selected filters is created. |
-| [Actions](Flow-Actions) | Add messages, write to the Timeline, clear entries or retrieve the log. |
+| [Actions](Flow-Actions) | Add messages, write to the Timeline, send to a Syslog client, clear entries or retrieve the log. |
 
 ## Triggers
 

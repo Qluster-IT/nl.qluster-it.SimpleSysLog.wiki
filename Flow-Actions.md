@@ -13,6 +13,7 @@ translated in Homey.
 | **Add Something to the Simple Log** | Adds the message with an optional group, severity and facility. |
 | **Add Something to the Timeline and the Log** | Adds the message to both the log and Homey's Timeline. |
 | **Add Something to the Timeline** | Adds a Timeline notification without adding a log entry. |
+| **Add Something to the Syslog** | Sends a message through a selected Syslog client device. |
 
 The grouped Timeline-and-log action also includes optional group, severity and
 facility fields. The group is stored as the entry's **App** value. When
@@ -60,3 +61,16 @@ Use [App settings](App-Settings) to download a file directly.
 For example, use the JSON format when a later Flow card needs to inspect or
 transform the records. Use CSV or Excel (Base64) when passing the export to a
 service that expects file contents; decode Base64 before treating it as a file.
+
+## Send to a Syslog receiver
+
+The Syslog client device adds the **Add Something to the Syslog** action.
+Select the client device, enter a message, and optionally set a group, severity
+and facility. The group is used as the Syslog application name for that
+message; if it is empty, the device's configured application name is used.
+
+This action sends the message to the external destination configured on the
+device. It does not by itself add the message to the local log. The device's
+**Log all Syslogs to the default Simple Log** setting can save a local copy.
+See [Syslog client](Syslog-client) for destination settings and automatic
+forwarding.

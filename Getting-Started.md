@@ -1,6 +1,6 @@
 # Getting started
 
-[Home](Home) · [Flows](Flows) · [App settings](App-Settings)
+[Home](Home) · [Flows](Flows) · [Syslog devices](Devices) · [App settings](App-Settings)
 
 ## Add your first log entry
 
@@ -71,3 +71,7 @@ or retrieve the log as a token. See [Flows](Flows) and
 For an in-Homey automation, the Flow cards are usually the simplest way to
 record or retrieve data. Scripts and other Homey apps can use the
 [app API](API).
+
+To exchange messages with other Syslog systems, pair a Syslog client to send
+messages out or a Syslog server to receive messages. See
+[Syslog devices](Devices) for setup details and network requirements.
