@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" role="img" aria-labelledby="title desc">
+  <title id="title">Simple (Sys) Log overview</title>
+  <desc id="desc">Flow cards, API calls and incoming Syslog messages add entries to the persistent log. The settings view, Flow trigger and Syslog client use those entries.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#64748b"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, Segoe UI, sans-serif; fill: #172033; }
+      .title { font-size: 25px; font-weight: 700; }
+      .head { font-size: 18px; font-weight: 650; }
+      .body { font-size: 15px; fill: #475569; }
+      .card { fill: #fff; stroke: #cbd5e1; stroke-width: 2; }
+      .line { fill: none; stroke: #64748b; stroke-width: 3; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="960" height="430" rx="18" fill="#f8fafc"/>
+  <text class="title" x="32" y="46">How entries move through Simple (Sys) Log</text>
+
+  <path class="line" d="M270 142H350"/>
+  <path class="line" d="M270 262H350"/>
+  <path class="line" d="M620 190C650 190 650 113 690 113"/>
+  <path class="line" d="M620 210H690"/>
+  <path class="line" d="M620 230C650 230 650 307 690 307"/>
+
+  <rect class="card" x="30" y="105" width="240" height="74" rx="12"/>
+  <text class="head" x="50" y="136">Flow cards and API</text>
+  <text class="body" x="50" y="160">Write messages and metadata</text>
+
+  <rect class="card" x="30" y="225" width="240" height="74" rx="12"/>
+  <text class="head" x="50" y="256">Syslog server</text>
+  <text class="body" x="50" y="280">Receive messages from devices</text>
+
+  <rect x="350" y="145" width="270" height="130" rx="16" fill="#fff1f4" stroke="#bc274a" stroke-width="3"/>
+  <text class="head" x="375" y="184">Simple (Sys) Log</text>
+  <text class="body" x="375" y="212">Persistent log entries</text>
+  <text class="body" x="375" y="239">Message · group · severity · facility</text>
+
+  <rect class="card" x="690" y="76" width="240" height="74" rx="12"/>
+  <text class="head" x="710" y="107">App settings</text>
+  <text class="body" x="710" y="131">Search, filter and export</text>
+
+  <rect class="card" x="690" y="173" width="240" height="74" rx="12"/>
+  <text class="head" x="710" y="204">Flow trigger</text>
+  <text class="body" x="710" y="228">React to matching new entries</text>
+
+  <rect class="card" x="690" y="270" width="240" height="74" rx="12"/>
+  <text class="head" x="710" y="301">Syslog client</text>
+  <text class="body" x="710" y="325">Forward eligible app entries</text>
+
+  <text class="body" x="32" y="390">Logging is not automatic for every Flow; add cards where needed or use the optional community script.</text>
+</svg>

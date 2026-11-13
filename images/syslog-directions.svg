@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" role="img" aria-labelledby="title desc">
+  <title id="title">Syslog device directions</title>
+  <desc id="desc">Incoming messages travel from external senders through the Syslog server into the log. Outgoing messages travel from a Flow or log entry through the Syslog client to an external receiver.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#64748b"/>
+    </marker>
+    <style>
+      text { font-family: system-ui, Segoe UI, sans-serif; fill: #172033; }
+      .title { font-size: 25px; font-weight: 700; }
+      .head { font-size: 18px; font-weight: 650; }
+      .body { font-size: 15px; fill: #475569; }
+      .card { fill: #fff; stroke: #cbd5e1; stroke-width: 2; }
+      .device { fill: #fff1f4; stroke: #bc274a; stroke-width: 2; }
+      .line { stroke: #64748b; stroke-width: 3; marker-end: url(#arrow); }
+    </style>
+  </defs>
+  <rect width="960" height="390" rx="18" fill="#f8fafc"/>
+  <text class="title" x="32" y="46">Syslog device directions</text>
+
+  <text class="head" x="32" y="100">Receive messages</text>
+  <rect class="card" x="32" y="117" width="230" height="76" rx="12"/>
+  <text class="head" x="52" y="148">External sender</text>
+  <text class="body" x="52" y="173">Router, server or device</text>
+  <line class="line" x1="262" y1="155" x2="355" y2="155"/>
+  <rect class="device" x="355" y="117" width="230" height="76" rx="12"/>
+  <text class="head" x="375" y="148">Syslog server</text>
+  <text class="body" x="375" y="173">Listens on Homey</text>
+  <line class="line" x1="585" y1="155" x2="678" y2="155"/>
+  <rect class="card" x="678" y="117" width="250" height="76" rx="12"/>
+  <text class="head" x="698" y="148">Simple (Sys) Log</text>
+  <text class="body" x="698" y="173">Stores received entries</text>
+
+  <text class="head" x="32" y="246">Send messages</text>
+  <rect class="card" x="32" y="263" width="230" height="76" rx="12"/>
+  <text class="head" x="52" y="294">Flow or log entry</text>
+  <text class="body" x="52" y="319">Select a message to send</text>
+  <line class="line" x1="262" y1="301" x2="355" y2="301"/>
+  <rect class="device" x="355" y="263" width="230" height="76" rx="12"/>
+  <text class="head" x="375" y="294">Syslog client</text>
+  <text class="body" x="375" y="319">Sends from Homey</text>
+  <line class="line" x1="585" y1="301" x2="678" y2="301"/>
+  <rect class="card" x="678" y="263" width="250" height="76" rx="12"/>
+  <text class="head" x="698" y="294">External receiver</text>
+  <text class="body" x="698" y="319">Syslog destination</text>
+</svg>

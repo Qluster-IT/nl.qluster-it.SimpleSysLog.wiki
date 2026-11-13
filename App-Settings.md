@@ -5,6 +5,8 @@
 Open Simple (Sys) Log's settings in Homey to review the log. With the full
 interface, entries appear in a grid with these columns:
 
+![Schematic of the settings log grid and filters](images/settings-grid.svg)
+
 | Column | Contents |
 | --- | --- |
 | Timestamp | When the entry was recorded |

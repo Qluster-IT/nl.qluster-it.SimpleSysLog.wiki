@@ -4,6 +4,8 @@ Simple (Sys) Log gives Homey Flows a persistent logbook for messages and events.
 Add entries from a Flow, optionally show them in Homey's Timeline, then review,
 filter and export the log from the app settings.
 
+![Overview of log sources and destinations](images/log-overview.svg)
+
 | I want to… | Start here |
 | --- | --- |
 | Install the app | [Homey App Store](https://homey.app/a/nl.nielsdeklerk.log/) (Homey v12.3.0 or newer) |
