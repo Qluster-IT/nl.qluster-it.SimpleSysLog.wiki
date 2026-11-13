@@ -27,9 +27,10 @@ add the received entries to Simple (Sys) Log.
 
 The listener accepts RFC 3164 and RFC 5424 style messages. A received entry uses
 the message body as its log message, the Syslog tag as its group/App, and the
-incoming severity, facility, timestamp and hostname as metadata. Messages the
-parser cannot recognize, or that do not contain a hostname, are not added to
-the local log.
+incoming severity, facility, timestamp and hostname as metadata. See
+[Severity levels](Severities) and [Categories](Categories) for the numeric
+severity and facility values. Messages the parser cannot recognize, or that do
+not contain a hostname, are not added to the local log.
 
 ## Port and transport notes
 

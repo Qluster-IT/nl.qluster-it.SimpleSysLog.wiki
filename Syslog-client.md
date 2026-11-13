@@ -21,10 +21,10 @@ multiple clients, each with its own destination and forwarding threshold.
 | **Log all Syslogs to the default Simple Log** | On by default. Also stores messages sent with the device's Flow action in the local log. |
 | **Log all default Logs to this Syslog from Level** | Defaults to **No**. Select a severity to enable automatic forwarding of Homey log entries at that level and less urgent levels. |
 
-The severity scale runs from `0` (**Emergency**, most urgent) to `7`
-(**Debug**, least urgent). For example, selecting **Warning** sends Warning,
-Notice, Info and Debug entries. **No** disables automatic forwarding; it does
-not disable the device's explicit Flow action.
+For example, selecting **Warning** sends Warning, Notice, Info and Debug
+entries. See [Severity levels](Severities) for all severity IDs and labels.
+**No** disables automatic forwarding; it does not disable the device's
+explicit Flow action.
 
 ## Send a Flow message
 
@@ -47,8 +47,7 @@ forwarding.
 
 ## Syslog metadata
 
-Severity IDs are `0` Emergency, `1` Alert, `2` Critical, `3` Error, `4`
-Warning, `5` Notice, `6` Info and `7` Debug. The Flow action's facility
-dropdown provides the standard Syslog facilities and Homey-oriented labels
-such as Flow, Device, App and Scene. These values determine Syslog priority;
-they are separate from the group/App label.
+The device Flow action's optional severity and category fields set Syslog
+priority metadata. See [Severity levels](Severities) and [Categories](Categories)
+for all labels and numeric values. These fields are separate from the group/App
+label.

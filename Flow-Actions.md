@@ -21,9 +21,8 @@ facility fields. The group is stored as the entry's **App** value. When
 included in the Timeline message too.
 
 The ungrouped actions only ask for a message. Use a grouped action when you
-need to filter by group, severity or facility later. Severity levels are
-listed in [Getting started](Getting-Started); facility choices are shown in
-the card's dropdown.
+need to filter by group, severity or category later. See the full
+[severity-level list](Severities) and [category list](Categories).
 
 Message fields accept text and Flow tokens. BLL-coded expressions are supported
 where the card indicates BLL support; BLL is not needed for ordinary text or

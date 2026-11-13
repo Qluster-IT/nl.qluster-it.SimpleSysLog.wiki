@@ -13,6 +13,9 @@ Choose the same severity and facility values on both sides. These are exact
 filters, not wildcard patterns. If an entry has no value for a filtered field,
 it will not match that filter.
 
+See [Severity levels](Severities) and [Categories](Categories) for the
+available labels and numeric values.
+
 The trigger provides these tokens:
 
 | Token | Meaning |

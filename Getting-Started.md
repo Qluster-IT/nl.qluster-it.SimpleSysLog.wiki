@@ -42,24 +42,11 @@ the **When** section. For example, filter it to group `Entry` and severity
 token. The trigger reacts to new entries; it does not replay entries that were
 already in the log.
 
-## Severity
+## Severity and category
 
-Grouped actions can assign one of the standard severity levels:
-
-| Value | Name |
-| --- | --- |
-| 0 | Emergency |
-| 1 | Alert |
-| 2 | Critical |
-| 3 | Error |
-| 4 | Warning |
-| 5 | Notice |
-| 6 | Info |
-| 7 | Debug |
-
-Severity is optional. Leave it empty when the distinction is not useful. The
-facility field is also optional; choose the appropriate value from the Flow
-card's list.
+Grouped actions can assign an optional severity and category. Leave either
+field empty when the distinction is not useful. See the full
+[severity-level list](Severities) and [category list](Categories).
 
 ## Keep and export entries
 

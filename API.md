@@ -88,9 +88,9 @@ Send JSON to `PUT /addlog/` with a non-empty `log` field:
 ```
 
 `group`, `severity`, `facility`, `hostname` and `timestamp` are optional.
-Omitting the timestamp records the current time. Use the numeric severity and
-facility values offered by the Flow cards. A group name is limited to 100
-characters.
+Omitting the timestamp records the current time. Use the numeric values in the
+[severity-level](Severities) and [category](Categories) references. A group name
+is limited to 100 characters.
 
 ## Query the log
 

@@ -8,6 +8,8 @@
 - [Syslog devices](Devices)
   - [Syslog client](Syslog-client)
   - [Syslog server](Syslog-server)
+- [Severity levels](Severities)
+- [Categories](Categories)
 - [App settings](App-Settings)
 - [API reference](API)
 - [Troubleshooting](Troubleshooting)

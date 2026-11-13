@@ -9,6 +9,7 @@ filter and export the log from the app settings.
 | Add my first message to the log | [Getting started](Getting-Started) |
 | Use Simple (Sys) Log in Flows | [Flows](Flows) |
 | Send messages to or receive messages from Syslog systems | [Syslog devices](Devices) |
+| Look up severity levels or categories | [Severity levels](Severities) · [Categories](Categories) |
 | Review, filter, export or retain log entries | [App settings](App-Settings) |
 | Read or write log entries from a script or another app | [API reference](API) |
 | Fix a logging or settings issue | [Troubleshooting](Troubleshooting) |
@@ -16,7 +17,7 @@ filter and export the log from the app settings.
 ## What can I do?
 
 - Add messages to a persistent log from a Flow.
-- Group entries and attach severity and facility values.
+- Group entries and attach severity and category (Syslog facility) values.
 - Add a message to the log, Homey's Timeline, or both.
 - Start another Flow when a log entry is generated.
 - Send selected or routine Homey log entries to an external Syslog receiver.
