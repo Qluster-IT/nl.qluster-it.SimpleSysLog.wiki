@@ -19,6 +19,11 @@ facility fields. The group is stored as the entry's **App** value. When
 **Show group in Timeline** is enabled in [app settings](App-Settings), it is
 included in the Timeline message too.
 
+The ungrouped actions only ask for a message. Use a grouped action when you
+need to filter by group, severity or facility later. Severity levels are
+listed in [Getting started](Getting-Started); facility choices are shown in
+the card's dropdown.
+
 Message fields accept text and Flow tokens. BLL-coded expressions are supported
 where the card indicates BLL support; BLL is not needed for ordinary text or
 tokens.
@@ -32,6 +37,8 @@ tokens.
 
 Clearing the log is destructive. For the age-based action, use a positive
 number of days; a value of `0` is treated like clearing the whole log.
+After a full clear, the app writes a confirmation entry, so the log may
+immediately show one new row.
 
 ## Retrieve the log
 
@@ -49,3 +56,7 @@ these formats:
 Base64 is an encoding for transporting data, not encryption. The action returns
 the complete log; it does not apply the current filters in the settings view.
 Use [App settings](App-Settings) to download a file directly.
+
+For example, use the JSON format when a later Flow card needs to inspect or
+transform the records. Use CSV or Excel (Base64) when passing the export to a
+service that expects file contents; decode Base64 before treating it as a file.

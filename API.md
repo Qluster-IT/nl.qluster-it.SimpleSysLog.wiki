@@ -48,6 +48,29 @@ Paths are relative to the app API.
 A basic query response contains a `logs` array and, when available, a `count`.
 Each entry can include `timestamp`, `message`, `app`, `severity`, `facility`
 and `hostname`. The `app` field corresponds to the Flow action's group.
+Without an export `returnType`, severity and facility are numeric values and
+the timestamp is returned as a date value (serialized as an ISO string by the
+API). For example:
+
+```json
+{
+  "logs": [
+    {
+      "timestamp": "2026-11-13T12:00:00.000Z",
+      "message": "Door opened",
+      "app": "Entry",
+      "severity": 6,
+      "facility": 17,
+      "hostname": "Homey"
+    }
+  ],
+  "count": 1
+}
+```
+
+The `count` is included when the request does not filter by severity, facility,
+hostname, app, message or timestamp. Both read endpoints limit a response to
+about 900 KB; use `skip` and `take` to page through larger logs.
 
 ## Add a log entry
 
@@ -81,8 +104,14 @@ characters.
 | `hostname` | Match a hostname |
 | `timestamp_fromUTC`, `timestamp_toUTC` | Restrict the timestamp range |
 | `skip`, `take` | Select a page |
-| `timestampFormat` | Add a formatted timestamp field to each entry |
+| `timestampFormat` | Add a formatted `timestamp_formatted` field to each entry |
 | `returnType` | Return `json`, `json_base64`, `csv`, `csv_base64`, `xlsx` or `xlsx_base64` |
+
+App/group, message and hostname filters match text without case sensitivity.
+The timestamp bounds use UTC. When `returnType` is set, the response contains
+the corresponding `json`, `csv` or `xlsx` value instead of the default `logs`
+array; Base64 variants return encoded content. Exported severity and facility
+values are names rather than numeric IDs.
 
 For example, request the first 100 entries for a group:
 

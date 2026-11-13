@@ -14,34 +14,59 @@ interface, entries appear in a grid with these columns:
 | Facility | The entry's facility |
 | Hostname | The hostname, when one was supplied |
 
-The grid opens with the newest entries first. Use the column filters to narrow
-the displayed entries by timestamp, message, app/group, severity, facility or
-hostname. The grid menu includes manual refresh, an auto-refresh toggle, and
-options to save the column layout. New entries can appear automatically while
-auto-refresh is enabled.
+The grid opens with the newest entries first and shows 50 entries per page by
+default. Choose 10, 15, 20, 25, 50, 75, 100 or 250 entries per page. Resize or
+move columns to suit the screen; use the grid menu's **Save columns** option to
+preserve the layout.
+
+### Filter the view
+
+- **Timestamp:** choose start and end dates.
+- **Message, App and Hostname:** enter text to find matching values.
+- **Severity and Facility:** choose a value from the dropdown.
+
+Text matching is case-insensitive and finds partial matches.
+
+Filters narrow the displayed page; they do not delete or change log entries.
+Clear a filter to show entries that it was hiding.
+
+### Refresh and display
+
+The grid menu offers **Refresh Log**, **Auto refresh**, and **Show hints**.
+Auto-refresh is enabled by default and adds new entries as they arrive. Turn it
+off when you prefer to refresh manually. The rotate icon turns the view by
+90 degrees for a different screen orientation.
 
 ## Export
 
 Use the grid menu to download the complete log as **Excel**, **CSV** or **JSON**.
 The export is not limited to the rows currently visible after filtering.
 
-The settings view lets you configure the filenames for each format. The Excel
+The export columns include timestamp, severity, facility, app/group and message.
+JSON and CSV carry the full log data; Excel presents the fields in columns. The
 option **Include UTC in Excel** adds an ISO timestamp in UTC alongside the
-local timestamp. BLL-coded filenames are optional; plain filenames work too.
+local timestamp.
+
+In the settings panel, configure the filename used for each format. The default
+names include a date and time so repeated exports do not overwrite one another.
+BLL-coded filenames are optional; plain filenames work too.
 
 ## Retention and Timeline
 
 In the settings panel:
 
 - **Number of days to keep the log** removes older entries automatically.
-  Leave the field empty to disable automatic cleanup. Cleanup is checked
-  periodically.
+  Leave the field empty to disable automatic cleanup. The app checks for old
+  entries hourly.
 - **Show group in Timeline** prefixes the group to messages created by the
   grouped Timeline-and-log action.
 - **Debug** is intended for developer diagnostics and can use a lot of memory.
   Leave it off unless requested by support.
 
 Save settings after changing these options.
+
+A full clear writes a confirmation entry. Age-based cleanup can also add a
+note when it removes old logbooks. See [Flow actions](Flow-Actions) for details.
 
 ## Using settings without BLL
 

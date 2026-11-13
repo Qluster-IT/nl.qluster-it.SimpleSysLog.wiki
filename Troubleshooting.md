@@ -1,0 +1,45 @@
+# Troubleshooting
+
+[Home](Home) · [Getting started](Getting-Started) · [App settings](App-Settings)
+
+## A Flow ran but I cannot see an entry
+
+- Confirm that the action writes to the log. **Add Something to the Timeline**
+  only posts a Timeline notification; it does not create a log entry.
+- Check that the Flow is enabled and that the message contains the expected
+  text or token values.
+- Clear the filters in the settings grid. A group is shown in the **App**
+  column, not as a separate group column.
+- Use **Refresh Log** or enable **Auto refresh** if the view is not updating.
+
+## My trigger did not start
+
+**A log is generated** reacts to new entries only. It does not replay entries
+that were already present when the Flow was created. Check that the trigger's
+group, severity and facility filters match the values used by the action. Leave
+optional filters empty while testing.
+
+## The group is missing from the Timeline
+
+The group appears in the log's **App** column when the grouped action is used.
+To prefix it to the Timeline message, enable **Show group in Timeline** in
+[app settings](App-Settings). This setting affects the grouped
+Timeline-and-log action.
+
+## A cleared log immediately shows an entry
+
+After clearing, the app writes a confirmation entry. The existing entries are
+removed; the new row confirms the clear action.
+
+## The settings screen is a basic log view
+
+The app's basic view remains usable without Better Logic Library. Install BLL
+if you need the full grid, filters and export settings; see
+[App settings](App-Settings).
+
+## Automatic cleanup did not happen immediately
+
+Automatic retention is checked hourly. Set **Number of days to keep the log**
+to a positive value, or leave it empty to turn automatic cleanup off. Do not
+confuse this setting with the Flow action for clearing older entries: that
+action treats `0` as a request to clear the whole log.

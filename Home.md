@@ -10,6 +10,7 @@ filter and export the log from the app settings.
 | Use Simple (Sys) Log in Flows | [Flows](Flows) |
 | Review, filter, export or retain log entries | [App settings](App-Settings) |
 | Read or write log entries from a script or another app | [API reference](API) |
+| Fix a logging or settings issue | [Troubleshooting](Troubleshooting) |
 
 ## What can I do?
 
@@ -20,6 +21,10 @@ filter and export the log from the app settings.
 - Review entries in the app settings, including new entries as they arrive.
 - Export the complete log as CSV, Excel or JSON.
 - Clear the complete log or remove older entries.
+
+Entries can be created by multiple Flows and integrations. Use a consistent
+group name to make related messages easy to filter, and choose a severity when
+you want to distinguish errors or warnings from routine events.
 
 ## Before you start
 

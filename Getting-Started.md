@@ -15,6 +15,15 @@ To keep entries easy to find, use a consistent group name. The group is shown
 as the **App** value in the log viewer. If you also want severity and facility
 metadata, choose an action that has those optional fields.
 
+### Example: record a door event
+
+1. In **When**, choose the door sensor's changed-state trigger.
+2. In **Then**, choose **Add Something to the Simple Log**.
+3. Enter a message such as `Front door opened`, set the group to `Entry`, and
+   choose a severity such as **Notice**.
+4. Save the Flow, open the door to test it, and filter the settings view by
+   `Entry` to find the entry.
+
 ## Choose where the message goes
 
 - **Log only:** use **Add Something to the Log**.
@@ -26,6 +35,12 @@ metadata, choose an action that has those optional fields.
 The grouped Timeline-and-log action adds the group to both destinations. The
 app setting **Show group in Timeline** controls whether the group is prefixed
 to that Timeline message.
+
+To start a second Flow when an entry is written, use **A log is generated** in
+the **When** section. For example, filter it to group `Entry` and severity
+**Warning**, then add a notification action that includes the trigger's `log`
+token. The trigger reacts to new entries; it does not replay entries that were
+already in the log.
 
 ## Severity
 

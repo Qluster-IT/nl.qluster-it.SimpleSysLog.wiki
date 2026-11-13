@@ -7,3 +7,4 @@
   - [Actions](Flow-Actions)
 - [App settings](App-Settings)
 - [API reference](API)
+- [Troubleshooting](Troubleshooting)
