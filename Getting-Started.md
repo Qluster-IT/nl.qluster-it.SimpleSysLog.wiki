@@ -2,6 +2,9 @@
 
 [Home](Home) · [Flows](Flows) · [Syslog devices](Devices) · [App settings](App-Settings)
 
+Install [Simple (Sys) Log from the Homey App Store](https://homey.app/a/nl.nielsdeklerk.log/);
+the app requires Homey v12.3.0 or newer.
+
 ## Add your first log entry
 
 1. Create a Flow and choose the event that should be recorded, such as a device

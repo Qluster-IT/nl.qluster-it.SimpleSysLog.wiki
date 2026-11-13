@@ -58,6 +58,11 @@ Base64 is an encoding for transporting data, not encryption. The action returns
 the complete log; it does not apply the current filters in the settings view.
 Use [App settings](App-Settings) to download a file directly.
 
+When saving a Flow export with BLL, match the receiving file action to the
+selected format: pass plain CSV or JSON to **Save Text**, and use **Save
+Base64** for a Base64 variant. The [forum export discussion](https://community.homey.app/t/app-pro-simple-sys-log-use-this-app-for-simple-sys-logging/77533/595)
+specifically recommends **Save Text** for CSV.
+
 For example, use the JSON format when a later Flow card needs to inspect or
 transform the records. Use CSV or Excel (Base64) when passing the export to a
 service that expects file contents; decode Base64 before treating it as a file.

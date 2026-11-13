@@ -49,6 +49,13 @@ with its normal log source. It is separate from sending a message through the
 device Flow action. The local-copy setting does not control automatic
 forwarding.
 
+## Network security
+
+The client supports TCP and UDP, but has no TLS transport option. Messages sent
+by this device are not encrypted by Simple (Sys) Log. Keep the receiver on a
+trusted network or use a separately secured relay or tunnel; do not send
+passwords, tokens or other secrets in Syslog messages.
+
 ## Syslog metadata
 
 The device Flow action's optional severity and category fields set Syslog

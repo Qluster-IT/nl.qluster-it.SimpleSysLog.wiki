@@ -40,13 +40,25 @@ await app.put({
 
 Paths are relative to the app API.
 
-| Method | Path | Operation |
-| --- | --- | --- |
-| `GET` | `/` | Get log entries. The response is limited to about 900 KB. |
-| `POST` | `/` | Query log entries with filters and paging. |
-| `PUT` | `/addlog/` | Add a log entry. |
-| `GET` | `/clearlog/` | Clear the complete log. This is destructive. |
-| `GET` | `/getlogdownloadurl/:returnType` | Create a temporary download for `csv`, `xlsx` or `json`. |
+| Method | Path | Operation | Access |
+| --- | --- | --- | --- |
+| `GET` | `/` | Get log entries. The response is limited to about 900 KB. | Public |
+| `POST` | `/` | Query log entries with filters and paging. | Homey authorization |
+| `PUT` | `/addlog/` | Add a log entry. | Homey authorization |
+| `GET` | `/clearlog/` | Clear the complete log. This is destructive. | Homey authorization |
+| `GET` | `/getlogdownloadurl/:returnType` | Create a temporary download for `csv`, `xlsx` or `json`. | Public |
+
+### Access and privacy
+
+Homey protects app API endpoints by default, but the current app manifest marks
+`GET /` and `GET /getlogdownloadurl/:returnType` as public. Homey's
+[Web API documentation](https://apps.developer.homey.app/advanced/web-api)
+explains that public endpoints can be called without an API token. The other
+routes above use Homey's normal app authorization.
+
+Because the public `GET /` route returns log data, do not store passwords,
+access tokens or other sensitive information in entries. Use Homey's API
+client where possible rather than sharing direct endpoint URLs.
 
 A basic query response contains a `logs` array and, when available, a `count`.
 Each entry can include `timestamp`, `message`, `app`, `severity`, `facility`

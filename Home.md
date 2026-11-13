@@ -6,6 +6,7 @@ filter and export the log from the app settings.
 
 | I want to… | Start here |
 | --- | --- |
+| Install the app | [Homey App Store](https://homey.app/a/nl.nielsdeklerk.log/) (Homey v12.3.0 or newer) |
 | Add my first message to the log | [Getting started](Getting-Started) |
 | Use Simple (Sys) Log in Flows | [Flows](Flows) |
 | Automatically add or remove logging cards in Flows | [Flow logging scripts](Flow-Logging-Scripts) |
@@ -33,10 +34,16 @@ Entries can be created by multiple Flows and integrations. Use a consistent
 group name to make related messages easy to filter, and choose a severity when
 you want to distinguish errors or warnings from routine events.
 
+> **Scope:** Simple (Sys) Log does not automatically record every Flow run.
+> It records entries sent to it by its Flow cards, API or Syslog devices. Add
+> logging cards where you need them, or use the optional
+> [community script](Flow-Logging-Scripts) to add them to selected Flows.
+
 ## Before you start
 
-Install Simple (Sys) Log on Homey. Create and enable a Flow with one of the
-app's logging actions; see [Getting started](Getting-Started).
+Install [Simple (Sys) Log from the Homey App Store](https://homey.app/a/nl.nielsdeklerk.log/);
+the app requires Homey v12.3.0 or newer. Create and enable a Flow with one of
+the app's logging actions; see [Getting started](Getting-Started).
 
 Better Logic Library (BLL) is optional for basic logging. Without its settings
 assets, the app still provides a simpler log view and basic controls. Installing
