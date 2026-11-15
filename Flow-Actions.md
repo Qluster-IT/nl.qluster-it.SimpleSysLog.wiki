@@ -69,6 +69,37 @@ For example, use the JSON format when a later Flow card needs to inspect or
 transform the records. Use CSV or Excel (Base64) when passing the export to a
 service that expects file contents; decode Base64 before treating it as a file.
 
+## Archive the log to FTP
+
+Use a scheduled Flow to save the complete log on a server with
+[FTP Client](https://github.com/Qluster-IT/nl.qluster-it.FtpClient/wiki).
+This adapts the developer's
+[forum export example](https://community.homey.app/t/70876/110).
+
+1. Configure an FTP Connection in FTP Client and verify that you can upload
+   to the destination folder. Keep Better Logic Library running for the export.
+2. Add a scheduled trigger, for example once daily.
+3. Add **Get the (whole) log** and choose **Excel (base64)**.
+4. Connect FTP Client's
+   [Save File from base64](https://github.com/Qluster-IT/nl.qluster-it.FtpClient/wiki/Flow-Actions-Save-File-from-base64)
+   after the export action. Pass the log-export action's **Log** output token into
+   FTP Client's **File** field without encoding it again.
+5. Select the destination folder and enter `log.xlsx` as the filename.
+6. Run the Flow and download the saved file to verify that it opens as an
+   Excel workbook.
+
+To retain daily copies instead of replacing `log.xlsx`, use a varying filename,
+such as `log-{[ date("yyyy-MM-dd") ]}.xlsx`. See
+[BLL's FTP filename examples](https://github.com/Qluster-IT/nl.qluster-it.BetterLogicLibrary/wiki/App-FTP-Client#two-filename-styles-from-the-ftp-topic).
+Multiple exports on the same day still share that filename; include a time
+or another distinguishing value when needed.
+
+For CSV or JSON, choose **CSV (base64)** or **JSON (base64)** and use a `.csv`
+or `.json` filename respectively. The export contains the whole log, including
+entries in previous exports, rather than only new entries since the last run.
+Protect exported values, restrict server access, and choose a retention policy
+appropriate for your logs.
+
 ## Send to a Syslog receiver
 
 The Syslog client device adds the **Add Something to the Syslog** action.
