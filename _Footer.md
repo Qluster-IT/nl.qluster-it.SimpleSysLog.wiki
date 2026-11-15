@@ -1,3 +1,6 @@
-**Need help?** Visit the
-[Simple (Sys) Log Homey Community topic](https://community.homey.app/t/app-pro-simple-sys-log-use-this-app-for-simple-sys-logging/77533)
-or [report an issue on GitHub](https://github.com/Qluster-IT/nl.qluster-it.SimpleSysLog/issues).
+**Support development** - If Simple (Sys) Log is useful to you, you can support its
+continued development through [GitHub Sponsors](https://github.com/sponsors/XeroxQ),
+[Patreon](https://www.patreon.com/QlusterIT),
+[PayPal](https://www.paypal.com/paypalme/qlusterit), or
+[bunq](https://bunq.me/QlusterIT).<br>
+Thank you!

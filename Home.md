@@ -54,3 +54,9 @@ ordinary text and Homey Flow tokens without making BLL a prerequisite. See
 [BLL coding](BLL-Coding) for supported fields and examples.
 
 > Flow card names may be translated in Homey and can vary between app versions.
+
+## Support
+
+Visit the
+[Simple (Sys) Log Homey Community topic](https://community.homey.app/t/app-pro-simple-sys-log-use-this-app-for-simple-sys-logging/77533)
+or [report an issue on GitHub](https://github.com/Qluster-IT/nl.qluster-it.SimpleSysLog/issues).
