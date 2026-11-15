@@ -2,6 +2,30 @@
 
 [Home](Home) · [Getting started](Getting-Started) · [Flows](Flows)
 
+## Choose an example
+
+| What you want to do | Start here |
+| --- | --- |
+| Record a door opening | [First door-event example](Getting-Started#example-record-a-door-event) |
+| Add the current time to a message | [Use BLL text below](#log-a-message-with-the-current-time) |
+| Follow queued Advanced Triggers requests | [Sequential logging below](#log-advanced-triggers-requests-in-order) |
+| Save a complete log to an FTP server | [FTP archive walkthrough](Flow-Actions#archive-the-log-to-ftp) |
+| Log from HomeyScript or another app | [Flow logging scripts](Flow-Logging-Scripts) |
+
+## Log a message with the current time
+
+Install BLL and make [your first log entry](Getting-Started#add-your-first-log-entry)
+work first. In the **Message** field of a logging action, enter:
+
+```text
+Door opened at {[date("HH:mm")]}.
+```
+
+Run the Flow and check the entry in [app settings](App-Settings). It should
+contain the time when the action ran, rather than the expression. Use the
+door sensor's trigger for a real door-event Flow; running the action by hand
+only tests the message. See [BLL coding](BLL-Coding) for all supported fields.
+
 ## Log Advanced Triggers requests in order
 
 Use Simple (Sys) Log to see which messages an Advanced Triggers Sequential

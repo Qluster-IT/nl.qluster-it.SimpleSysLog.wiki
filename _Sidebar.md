@@ -1,11 +1,29 @@
 ## Simple (Sys) Log
 
-- [Home](Home) · [Getting started](Getting-Started)
+- [Home](Home)
+- [Getting started](Getting-Started)
 - [App settings](App-Settings)
 - [Devices](Devices)
-  - [Syslog client](Syslog-client) · [Flowcards](Syslog-client-Flowcards)
-  - [Syslog server](Syslog-server)
+    - [Syslog client](Syslog-client)
+        - [Flowcards](Syslog-client-Flowcards)
+            - [Actions](Syslog-client-Flowcards-Actions)
+    - [Syslog server](Syslog-server)
 - [Flows](Flows)
-  - [Triggers](Flow-Triggers) · [Actions](Flow-Actions)
-- [Examples and coding](Getting-Started#example-record-a-door-event) · [API](API)
+    - [Triggers](Flow-Triggers)
+    - [Actions](Flow-Actions)
+- [Examples](Examples)
 - [Troubleshooting](Troubleshooting)
+
+## Guides
+
+- [Flow logging scripts](Flow-Logging-Scripts)
+- [Severity levels](Severities)
+- [Categories](Categories)
+- [API](API)
+
+## Integrations
+
+- [Better Logic Library (BLL coding)](BLL-Coding)
+- [FTP Client](App-FTP-Client)
+- [Advanced Triggers](App-Advanced-Triggers)
+- [HomeyScript](App-HomeyScript)

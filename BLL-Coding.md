@@ -54,6 +54,14 @@ pattern for its default Excel, CSV and JSON export filenames.
 You can also insert Homey Flow tokens in supported message fields using Homey's
 token picker. BLL expressions can be part of the same text as those tokens.
 
+## Other uses of BLL
+
+BLL also supplies the full settings interface and temporary download support
+used by this app. These are separate from evaluating message expressions.
+See [app settings](App-Settings#using-settings-without-bll) for the limited
+view without BLL, and [BLL's file-server settings](https://github.com/Qluster-IT/nl.qluster-it.BetterLogicLibrary/wiki/App-Settings#file-server)
+when a supported export offers a download link.
+
 ## Requirements and troubleshooting
 
 BLL must be installed and available to Homey for expressions to be evaluated.
