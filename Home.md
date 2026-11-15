@@ -6,6 +6,8 @@ filter and export the log from the app settings.
 
 ![Overview of log sources and destinations](images/log-overview.svg)
 
+*Illustration: Flow, API and Syslog messages can enter the local log; exports and forwarding provide separate destinations.*
+
 | I want to… | Start here |
 | --- | --- |
 | Install the app | [Homey App Store](https://homey.app/a/nl.nielsdeklerk.log/) (Homey v12.3.0 or newer) |
@@ -41,6 +43,10 @@ you want to distinguish errors or warnings from routine events.
 > logging cards where you need them, or use the optional
 > [community script](Flow-Logging-Scripts) to add them to selected Flows.
 
+## Privacy first
+
+Logs can reveal routines, device names, network addresses and other private data. Do not log passwords or tokens. Restrict access to exports and receivers. The app exposes a public log-reading route; see [API access and privacy](API#access-and-privacy). Syslog traffic is not encrypted by these devices.
+
 ## Before you start
 
 Install [Simple (Sys) Log from the Homey App Store](https://homey.app/a/nl.nielsdeklerk.log/);
@@ -48,12 +54,16 @@ the app requires Homey v12.3.0 or newer. Create and enable a Flow with one of
 the app's logging actions; see [Getting started](Getting-Started).
 
 Better Logic Library (BLL) is optional for basic logging. Without its settings
-assets, the app still provides a simpler log view and basic controls. Installing
+assets, the app provides a simpler view of the temporary backlog and basic controls. Installing
 BLL enables the full settings interface and BLL-coded text fields. You can use
 ordinary text and Homey Flow tokens without making BLL a prerequisite. See
 [BLL coding](BLL-Coding) for supported fields and examples.
 
 > Flow card names may be translated in Homey and can vary between app versions.
+
+## Next steps
+
+[Write your first entry](Getting-Started#add-your-first-log-entry), then [filter or export it](App-Settings) or try an [example Flow](Flow-Triggers-Log_generated#example).
 
 ## Support
 

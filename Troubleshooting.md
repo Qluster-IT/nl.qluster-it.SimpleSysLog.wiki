@@ -2,6 +2,11 @@
 
 [Home](Home) · [Getting started](Getting-Started) · [App settings](App-Settings)
 
+## Contents
+
+- [Missing log entry](#a-flow-ran-but-i-cannot-see-an-entry) · [Trigger](#my-trigger-did-not-start) · [Timeline](#the-group-is-missing-from-the-timeline)
+- [Settings and cleanup](#the-settings-screen-is-a-basic-log-view) · [Client](#a-syslog-client-cannot-send-a-message) · [Server](#the-syslog-server-does-not-receive-messages)
+
 ## A Flow ran but I cannot see an entry
 
 - Confirm that the action writes to the log. **Add Something to the Timeline**
@@ -10,7 +15,7 @@
   text or token values.
 - Clear the filters in the settings grid. A group is shown in the **App**
   column, not as a separate group column.
-- Use **Refresh Log** or enable **Auto refresh** if the view is not updating.
+- Use **Refresh Log** or enable **Auto refresh** if the view is not updating. Run the test again and confirm that its new row appears.
 
 ## My trigger did not start
 
@@ -33,8 +38,9 @@ removed; the new row confirms the clear action.
 
 ## The settings screen is a basic log view
 
-The app's basic view remains usable without Better Logic Library. Install BLL
-if you need the full grid, filters and export settings; see
+The basic view uses the temporary backlog and does not display the full
+file-based log after migration. Install BLL if you need the full grid, filters
+and export settings; see
 [App settings](App-Settings).
 
 ## A BLL expression appears literally
@@ -70,4 +76,8 @@ fail because the app may not have permission to bind them; try a port such as
 1514 and configure the sender to match. Also check that received messages have
 a recognizable Syslog header and hostname, and that **Log all received
 Syslogs** is enabled if you expect them to appear in the local log.
-See [Syslog server](Syslog-server) for receiver configuration details.
+See [Syslog server](Syslog-server) for receiver configuration details. Send a fresh test message and confirm it appears.
+
+## Logs immediately after a restart are missing
+
+Apps may need time to start. Add a short delay before the logging action in your startup Flow, run a controlled restart test, and increase it if needed. [RogerSt's community example](https://community.homey.app/t/homey-pro-restart-history/103742/10) used 30 seconds; your Homey may need a different delay.

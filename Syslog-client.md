@@ -49,6 +49,8 @@ with its normal log source. It is separate from sending a message through the
 device Flow action. The local-copy setting does not control automatic
 forwarding.
 
+For the card's arguments and example, see [Syslog client Flowcards](Syslog-client-Flowcards).
+
 ## Network security
 
 The client supports TCP and UDP, but has no TLS transport option. Messages sent

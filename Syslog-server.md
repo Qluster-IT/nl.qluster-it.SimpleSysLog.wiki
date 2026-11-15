@@ -7,7 +7,7 @@ add the received entries to Simple (Sys) Log.
 
 ## Set up a receiver
 
-1. If this device is available in your Homey version, add the **Syslog server**
+1. Add the **Syslog server**
    device and choose a listening port. If the default port `514` does not
    start, use a port such as `1514`.
 2. Configure each external sender with Homey's LAN address, the same port and
@@ -43,3 +43,5 @@ not contain a hostname, are not added to the local log.
 - The listener binds to all available network interfaces. Syslog traffic is
   not authenticated or encrypted by this device; keep it on a trusted network
   and do not expose its port directly to the Internet.
+
+Next: [check the log](App-Settings), or follow [troubleshooting](Troubleshooting#the-syslog-server-does-not-receive-messages) if your test is missing.

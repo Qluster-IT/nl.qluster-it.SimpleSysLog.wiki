@@ -3,7 +3,20 @@
 [Home](Home) · [Flows](Flows) · [Triggers](Flow-Triggers) · Actions
 
 Use Simple (Sys) Log actions in a Flow's **Then** section. Card labels may be
-translated in Homey.
+translated in Homey. Each card has its own reference:
+
+| Card | Purpose |
+| --- | --- |
+| [Add Something to the Log](Flow-Actions-Input_log) | Write a message to the log. |
+| [Add Something to the Simple Log](Flow-Actions-Input_group_log) | Write a message with optional group, severity and facility. |
+| [Add Something to the Timeline and the Log](Flow-Actions-Input_logtimeline) | Write a message to the log and Timeline. |
+| [Add Something to the Timeline and the Log (grouped)](Flow-Actions-Input_group_logtimeline) | Write to both with optional group, severity and facility. |
+| [Add Something to the Timeline](Flow-Actions-Input_timeline) | Post a Timeline notification without a log entry. |
+| [Get the (whole) log](Flow-Actions-get_log) | Return the entire log as a token. |
+| [Clear log data older then (Days)](Flow-Actions-Clear_log_Older) | Remove older daily log files. |
+| [Clear the whole Log](Flow-Actions-Clear_log) | Delete all log entries. |
+
+The device action has its own [Syslog client Flowcards](Syslog-client-Flowcards) index.
 
 ## Add entries
 
@@ -72,9 +85,12 @@ service that expects file contents; decode Base64 before treating it as a file.
 ## Archive the log to FTP
 
 Use a scheduled Flow to save the complete log on a server with
-[FTP Client](https://github.com/Qluster-IT/nl.qluster-it.FtpClient/wiki).
+[FTP Client setup](https://github.com/Qluster-IT/nl.qluster-it.FtpClient/wiki/Getting-Started).
 This adapts the developer's
 [forum export example](https://community.homey.app/t/70876/110).
+
+> **Warning:** saving to an existing FTP filename replaces that file. Use an
+> unused test name and protect the destination, because logs can contain private data.
 
 1. Configure an FTP Connection in FTP Client and verify that you can upload
    to the destination folder. Keep Better Logic Library running for the export.
@@ -108,7 +124,7 @@ and facility. The group is used as the Syslog application name for that
 message; if it is empty, the device's configured application name is used.
 
 This action sends the message to the external destination configured on the
-device. It does not by itself add the message to the local log. The device's
+device. The device's
 **Log all Syslogs to the default Simple Log** setting can save a local copy.
 See [Syslog client](Syslog-client) for destination settings and automatic
 forwarding.

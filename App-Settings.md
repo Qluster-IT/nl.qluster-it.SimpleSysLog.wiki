@@ -2,7 +2,14 @@
 
 [Home](Home) · [Getting started](Getting-Started) · [Flow actions](Flow-Actions)
 
-Open Simple (Sys) Log's settings in Homey to review the log. With the full
+In Homey, open **Apps**, select **Simple (Sys) Log**, and open its settings. In the full log grid, open the grid menu and choose **Settings** for retention, Timeline and export preferences; press **Save** after editing.
+
+## Contents
+
+- [Filter the view](#filter-the-view) · [Refresh and display](#refresh-and-display)
+- [Export](#export) · [Retention and Timeline](#retention-and-timeline) · [Without BLL](#using-settings-without-bll)
+
+With the full
 interface, entries appear in a grid with these columns:
 
 ![Bundled app-settings screenshot with the log grid and export menu](images/app-settings-screenshot.png)
@@ -11,7 +18,7 @@ interface, entries appear in a grid with these columns:
 
 ![Landscape Homey mobile screenshot from the community forum](images/forum-settings-landscape.jpeg)
 
-*Screenshot shared by the developer in the [community topic](https://community.homey.app/t/app-pro-simple-sys-log-use-this-app-for-simple-sys-logging/77533/2).*
+*Historical 2023 screenshot shared by the developer in the [community topic](https://community.homey.app/t/app-pro-simple-sys-log-use-this-app-for-simple-sys-logging/77533/2); labels and layout may differ today.*
 
 | Column | Contents |
 | --- | --- |
@@ -31,7 +38,7 @@ state for the next visit. Column widths return to their default size.
 ### Filter the view
 
 - **Timestamp:** choose start and end dates.
-- **Message, App and Hostname:** enter text to find matching values.
+- **Message and App:** enter text to find matching values. The Hostname column is visible, but its filter is not currently passed to the log query; use an [API query](API#query-the-log) when hostname filtering is essential.
 - **Severity and Facility:** choose a value from the dropdown.
 
 Text matching is case-insensitive and finds partial matches.
@@ -55,7 +62,7 @@ The export is not limited to the rows currently visible after filtering.
 The export columns include timestamp, severity, facility, app/group and message.
 JSON and CSV carry the full log data; Excel presents the fields in columns. The
 option **Include UTC in Excel** adds an ISO timestamp in UTC alongside the
-local timestamp.
+local timestamp; it is off by default. Some facility names are not mapped by the export, even though the grid offers them.
 
 In the settings panel, configure the filename used for each format. The default
 names include a date and time so repeated exports do not overwrite one another.
@@ -79,12 +86,12 @@ In the settings panel:
   File-based retention keeps today and the configured number of preceding
   calendar days, deleting older daily log files and their indexes together.
   It does not promise an exact rolling number of hours.
-- **Show group in Timeline** prefixes the group to messages created by the
+- **Show group in Timeline** is on by default and prefixes the group to messages created by the
   grouped Timeline-and-log action.
 - **Debug** is intended for developer diagnostics and can use a lot of memory.
   Leave it off unless requested by support.
 
-Save settings after changing these options.
+The filename defaults are `Logs_{[date('yyyy-MM-dd_HH-mm-ss')]}` with `.xlsx`, `.csv`, or `.json`. Save settings after changing these options.
 
 A full clear writes a confirmation entry. Age-based cleanup can also add a
 note when it removes old logbooks. See [Flow actions](Flow-Actions) for details.
@@ -95,4 +102,11 @@ Better Logic Library is optional. If its settings assets are unavailable, the
 app retains a simpler log view with basic display controls, refresh, CSV and
 clear-log actions. The full grid, filters and export settings are available
 when the BLL-provided interface assets are present. Ordinary Flow logging does
-not require BLL. Log entries are stored in files rather than only in memory.
+not require BLL. The basic view reads the temporary backlog; it is not the full
+file-based log viewer after migration. Before full file storage is ready, the
+app keeps a temporary settings backlog of at most 2,000 entries, dropping the
+oldest when full. When full storage initializes it migrates the backlog to
+daily files. Empty retention means no automatic age limit for those files:
+watch available storage and keep external backups if needed.
+
+Next: [try a Flow](Getting-Started#add-your-first-log-entry), [export safely](Flow-Actions#archive-the-log-to-ftp), or [troubleshoot](Troubleshooting).

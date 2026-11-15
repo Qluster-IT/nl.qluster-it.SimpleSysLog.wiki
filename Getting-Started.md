@@ -20,7 +20,7 @@ metadata, choose an action that has those optional fields.
 
 ### Example: record a door event
 
-1. In **When**, choose the door sensor's changed-state trigger.
+1. In **When**, choose the door sensor's **opened** trigger.
 2. In **Then**, choose **Add Something to the Simple Log**.
 3. Enter a message such as `Front door opened`, set the group to `Entry`, and
    choose a severity such as **Notice**.
@@ -69,3 +69,5 @@ Ordinary text and inserted Flow tokens do not require BLL. See
 To exchange messages with other Syslog systems, pair a Syslog client to send
 messages out or a Syslog server to receive messages. See
 [Syslog devices](Devices) for setup details and network requirements.
+
+Next: [check the first entry](App-Settings), [try a notification Flow](Flow-Triggers-Log_generated#example), or [troubleshoot a missing entry](Troubleshooting#a-flow-ran-but-i-cannot-see-an-entry).

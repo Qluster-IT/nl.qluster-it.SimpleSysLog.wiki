@@ -2,27 +2,49 @@
 
 [Home](Home) · [Getting started](Getting-Started)
 
-Simple (Sys) Log provides Flow cards to add and retrieve log entries, send
-messages to Homey's Timeline, and clear old or all entries.
+Find every available card below. Labels may be translated in Homey.
 
-Use a trigger card in a Flow's **When** section to react to a new log entry.
-Use an action card in **Then** to write, export or clear entries. The app
-currently provides these two card groups:
+## App flowcards
 
-| Group | Use it to |
+<a id="triggers"></a>
+### Triggers
+
+[Trigger index](Flow-Triggers)
+
+| Card | Purpose |
 | --- | --- |
-| [Triggers](Flow-Triggers) | Start a Flow when a log entry matching selected filters is created. |
-| [Actions](Flow-Actions) | Add messages, write to the Timeline, send to a Syslog client, clear entries or retrieve the log. |
+| [A log is generated](Flow-Triggers-Log_generated) | Start a Flow for a new matching log entry. |
 
-## Triggers
+<a id="actions"></a>
+### Actions
 
-Start a Flow when a matching log entry is created. See
-[Flow triggers](Flow-Triggers).
+[Action index](Flow-Actions)
 
-## Actions
+| Card | Purpose |
+| --- | --- |
+| [Add Something to the Log](Flow-Actions-Input_log) | Write a message to the log. |
+| [Add Something to the Simple Log](Flow-Actions-Input_group_log) | Write a message with optional group, severity and facility. |
+| [Add Something to the Timeline and the Log](Flow-Actions-Input_logtimeline) | Write a message to the log and Timeline. |
+| [Add Something to the Timeline and the Log (grouped)](Flow-Actions-Input_group_logtimeline) | Write to both with optional group, severity and facility. |
+| [Add Something to the Timeline](Flow-Actions-Input_timeline) | Post a Timeline notification without a log entry. |
+| [Get the (whole) log](Flow-Actions-get_log) | Return the entire log as a token. |
+| [Clear log data older then (Days)](Flow-Actions-Clear_log_Older) | Remove older daily log files. |
+| [Clear the whole Log](Flow-Actions-Clear_log) | Delete all log entries. |
 
-Add messages, post to the Timeline, clear entries or retrieve the log as a
-token. See [Flow actions](Flow-Actions).
+## Device flowcards
 
-For scripts that add or remove logging cards across multiple Flows, see
-[Flow logging scripts](Flow-Logging-Scripts).
+### Syslog client
+
+[Syslog client Flowcards](Syslog-client-Flowcards) · [Actions](Syslog-client-Flowcards-Actions)
+
+| Card | Purpose |
+| --- | --- |
+| [Add Something to the Syslog](Syslog-client-Flowcards-Actions-syslogclient_log) | Send a message through the selected client. |
+
+The [Syslog server](Syslog-server) has no device Flowcards.
+
+## Related guides and examples
+
+- [First log and notification example](Getting-Started)
+- [Archive a log to FTP](Flow-Actions#archive-the-log-to-ftp)
+- [BLL coding](BLL-Coding) · [API](API) · [Flow logging scripts](Flow-Logging-Scripts)

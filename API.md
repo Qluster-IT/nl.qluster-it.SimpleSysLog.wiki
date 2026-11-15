@@ -20,7 +20,7 @@ const result = await app.get({ path: '/' });
 console.log(result.logs);
 ```
 
-Add a message:
+Add a message. The [community discussion](https://community.homey.app/t/simplify-code-api-call-syslog-and-option-to-send-log-to-timeline/89958) used an older API spelling; this version uses the current HomeyScript method. This writes to the log, not the Timeline:
 
 ```javascript
 const app = await Homey.apps.getApp({ id: 'nl.nielsdeklerk.log' });
@@ -123,10 +123,10 @@ is limited to 100 characters.
 | `returnType` | Return `json`, `json_base64`, `csv`, `csv_base64`, `xlsx` or `xlsx_base64` |
 
 App/group, message and hostname filters match text without case sensitivity.
-The timestamp bounds use UTC. When `returnType` is set, the response contains
+The timestamp fields represent dates: the app converts them to local calendar days and includes the end date, rather than applying exact timestamp boundaries. When `returnType` is set, the response contains
 the corresponding `json`, `csv` or `xlsx` value instead of the default `logs`
 array; Base64 variants return encoded content. Exported severity and facility
-values are names rather than numeric IDs.
+values are names rather than numeric IDs. The current facility-name map is incomplete, so some selected facilities can have no name in exports.
 
 For example, request the first 100 entries for a group:
 
