@@ -12,6 +12,7 @@ filter and export the log from the app settings.
 | --- | --- |
 | Install the app | [Homey App Store](https://homey.app/a/nl.nielsdeklerk.log/) (Homey v12.3.0 or newer) |
 | Add my first message to the log | [Getting started](Getting-Started) |
+| Follow a practical Flow example | [Examples](Examples) |
 | Use Simple (Sys) Log in Flows | [Flows](Flows) |
 | Automatically add or remove logging cards in Flows | [Flow logging scripts](Flow-Logging-Scripts) |
 | Send messages to or receive messages from Syslog systems | [Syslog devices](Devices) |

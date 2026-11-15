@@ -46,5 +46,6 @@ The [Syslog server](Syslog-server) has no device Flowcards.
 ## Related guides and examples
 
 - [First log and notification example](Getting-Started)
+- [Log Sequential requests](Examples#log-advanced-triggers-requests-in-order)
 - [Archive a log to FTP](Flow-Actions#archive-the-log-to-ftp)
 - [BLL coding](BLL-Coding) · [API](API) · [Flow logging scripts](Flow-Logging-Scripts)
