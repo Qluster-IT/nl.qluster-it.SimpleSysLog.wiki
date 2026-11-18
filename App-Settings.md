@@ -88,8 +88,6 @@ In the settings panel:
   It does not promise an exact rolling number of hours.
 - **Show group in Timeline** is on by default and prefixes the group to messages created by the
   grouped Timeline-and-log action.
-- **Debug** is intended for developer diagnostics and can use a lot of memory.
-  Leave it off unless requested by support.
 
 The filename defaults are `Logs_{[date('yyyy-MM-dd_HH-mm-ss')]}` with `.xlsx`, `.csv`, or `.json`. Save settings after changing these options.
 
