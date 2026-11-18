@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="190" viewBox="0 0 350 190">
+  <title>Previous and Next on pages of ten log entries</title>
+  <rect width="350" height="190" rx="14" fill="#f3f6fb"/>
+  <g font-family="system-ui,sans-serif" fill="#192638" font-size="14">
+    <text x="16" y="28" font-size="16" font-weight="700">Entries per page: 10</text>
+    <rect x="16" y="48" width="138" height="62" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <rect x="196" y="48" width="138" height="62" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <text x="27" y="72" font-weight="700">Page 1</text><text x="27" y="94">Newest 10</text>
+    <text x="207" y="72" font-weight="700">Page 2</text><text x="207" y="94">Next older 10</text>
+    <text x="175" y="137" text-anchor="middle" fill="#8a1633">Next →</text>
+    <text x="175" y="159" text-anchor="middle" fill="#8a1633">← Previous</text>
+  </g>
+</svg>

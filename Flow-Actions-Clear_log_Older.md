@@ -13,3 +13,7 @@ Remove older log data by age.
 > **Warning:** deletion cannot be undone. Export anything you need first.
 
 Create a test Flow with this action and Number `7`. Run it once, then inspect [App settings](App-Settings): daily files older than the retained period are gone. Use [automatic retention](App-Settings#retention-and-timeline) for recurring cleanup.
+
+![Illustration comparing clearing the whole log with keeping today's file and seven earlier days](images/log-cleanup.svg)
+
+*Illustration: file-backed cleanup uses a calendar-day cutoff.*

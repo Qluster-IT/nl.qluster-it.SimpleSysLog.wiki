@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="175" viewBox="0 0 350 175">
+  <title>Connect the Log output to the FTP File argument</title>
+  <rect width="350" height="175" rx="14" fill="#f3f6fb"/>
+  <g font-family="system-ui,sans-serif" fill="#192638" font-size="14">
+    <rect x="16" y="15" width="318" height="48" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <text x="30" y="36" font-weight="700">Get the (whole) log</text>
+    <text x="30" y="55">Format: Excel (base64)</text>
+    <text x="30" y="92" fill="#8a1633">↓ Log token → File field</text>
+    <rect x="16" y="106" width="318" height="53" rx="8" fill="#fff1f4" stroke="#bc274a"/>
+    <text x="30" y="129" font-weight="700">FTP Client: Save File from base64</text>
+    <text x="30" y="150">Example filename: log-test.xlsx</text>
+  </g>
+</svg>

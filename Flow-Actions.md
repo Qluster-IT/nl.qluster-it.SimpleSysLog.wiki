@@ -13,6 +13,7 @@ translated in Homey. Each card has its own reference:
 | [Add Something to the Timeline and the Log (grouped)](Flow-Actions-Input_group_logtimeline) | Write to both with optional group, severity and facility. |
 | [Add Something to the Timeline](Flow-Actions-Input_timeline) | Post a Timeline notification without a log entry. |
 | [Get the (whole) log](Flow-Actions-get_log) | Return the entire log as a token. |
+| [Get log export URL](Flow-Actions-get_log_export_url) | Prepare a complete export and return temporary local download addresses. |
 | [Clear log data older then (Days)](Flow-Actions-Clear_log_Older) | Remove older daily log files. |
 | [Clear the whole Log](Flow-Actions-Clear_log) | Delete all log entries. |
 
@@ -53,7 +54,7 @@ Clearing the log is destructive. The age-based action requires at least
 **1 day**, including values supplied by tokens. Zero, negative values, and
 invalid numbers fail without deleting anything. Use **Clear the whole Log**
 to delete everything.
-After a full clear, the app writes a confirmation entry, so the log may
+After a full clear of the file-backed log, the app writes a confirmation entry, so the log may
 immediately show one new row.
 
 ## Retrieve the log
@@ -71,7 +72,9 @@ these formats:
 
 Base64 is an encoding for transporting data, not encryption. The action returns
 the complete log; it does not apply the current filters in the settings view.
-Use [App settings](App-Settings) to download a file directly.
+Use [App settings](App-Settings#export) to download a file directly, or
+[Get log export URL](Flow-Actions-get_log_export_url) if an Advanced Flow
+needs a local URL instead of file contents.
 
 When saving a Flow export with BLL, match the receiving file action to the
 selected format: pass plain CSV or JSON to **Save Text**, and use **Save
@@ -84,37 +87,7 @@ service that expects file contents; decode Base64 before treating it as a file.
 
 ## Archive the log to FTP
 
-Use a scheduled Flow to save the complete log on a server with
-[FTP Client setup](https://github.com/Qluster-IT/nl.qluster-it.FtpClient/wiki/Getting-Started).
-This adapts the developer's
-[forum export example](https://community.homey.app/t/70876/110).
-
-> **Warning:** saving to an existing FTP filename replaces that file. Use an
-> unused test name and protect the destination, because logs can contain private data.
-
-1. Configure an FTP Connection in FTP Client and verify that you can upload
-   to the destination folder. Keep Better Logic Library running for the export.
-2. Add a scheduled trigger, for example once daily.
-3. Add **Get the (whole) log** and choose **Excel (base64)**.
-4. Connect FTP Client's
-   [Save File from base64](https://github.com/Qluster-IT/nl.qluster-it.FtpClient/wiki/Flow-Actions-Save-File-from-base64)
-   after the export action. Pass the log-export action's **Log** output token into
-   FTP Client's **File** field without encoding it again.
-5. Select the destination folder and enter `log.xlsx` as the filename.
-6. Run the Flow and download the saved file to verify that it opens as an
-   Excel workbook.
-
-To retain daily copies instead of replacing `log.xlsx`, use a varying filename,
-such as `log-{[ date("yyyy-MM-dd") ]}.xlsx`. See
-[BLL's FTP filename examples](https://github.com/Qluster-IT/nl.qluster-it.BetterLogicLibrary/wiki/App-FTP-Client#two-filename-styles-from-the-ftp-topic).
-Multiple exports on the same day still share that filename; include a time
-or another distinguishing value when needed.
-
-For CSV or JSON, choose **CSV (base64)** or **JSON (base64)** and use a `.csv`
-or `.json` filename respectively. The export contains the whole log, including
-entries in previous exports, rather than only new entries since the last run.
-Protect exported values, restrict server access, and choose a retention policy
-appropriate for your logs.
+Follow the [FTP Client archive walkthrough](App-FTP-Client#archive-the-log-to-ftp).
 
 ## Send to a Syslog receiver
 

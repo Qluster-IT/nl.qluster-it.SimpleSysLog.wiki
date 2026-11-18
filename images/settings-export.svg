@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="166" viewBox="0 0 350 166">
+  <title>Grid filters do not restrict downloads</title>
+  <rect width="350" height="166" rx="14" fill="#f3f6fb"/>
+  <g font-family="system-ui,sans-serif" fill="#192638" font-size="14">
+    <rect x="16" y="16" width="318" height="58" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <text x="30" y="39" font-weight="700">Filtered grid: Entry group only</text>
+    <text x="30" y="60">Front door opened</text>
+    <rect x="16" y="89" width="318" height="61" rx="8" fill="#fff1f4" stroke="#bc274a"/>
+    <text x="30" y="113" font-weight="700">Export menu: whole log</text>
+    <text x="30" y="135">CSV, Excel or JSON includes other groups</text>
+  </g>
+</svg>

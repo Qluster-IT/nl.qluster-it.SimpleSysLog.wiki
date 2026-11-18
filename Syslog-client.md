@@ -35,6 +35,10 @@ explicit Flow action.
 4. Save the Flow and check the receiver's log. If local copying is enabled,
    also check Simple (Sys) Log's app settings.
 
+![Illustration of the Syslog client sending an outgoing message](images/syslog-directions.svg)
+
+*Illustration: follow the outgoing route from a Flow through the client to the receiver.*
+
 When a group is supplied, the client uses it as the Syslog application name for
 that message; otherwise it uses the configured **App name**. In RFC 5424 the
 application name is in the message header. With RFC 3164 it is prefixed to the

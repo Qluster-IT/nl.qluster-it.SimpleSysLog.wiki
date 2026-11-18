@@ -9,8 +9,9 @@
 | Record a door opening | [First door-event example](Getting-Started#example-record-a-door-event) |
 | Add the current time to a message | [Use BLL text below](#log-a-message-with-the-current-time) |
 | Follow queued Advanced Triggers requests | [Sequential logging below](#log-advanced-triggers-requests-in-order) |
-| Save a complete log to an FTP server | [FTP archive walkthrough](Flow-Actions#archive-the-log-to-ftp) |
-| Log from HomeyScript or another app | [Flow logging scripts](Flow-Logging-Scripts) |
+| Save a complete log to an FTP server | [FTP archive walkthrough](App-FTP-Client#archive-the-log-to-ftp) |
+| Download a fresh CSV using a Flow token | [Export URL example](Flow-Actions-get_log_export_url#example-hand-a-local-csv-link-to-the-next-card) |
+| Log from HomeyScript | [HomeyScript integration](App-HomeyScript) |
 
 ## Log a message with the current time
 
@@ -25,6 +26,10 @@ Run the Flow and check the entry in [app settings](App-Settings). It should
 contain the time when the action ran, rather than the expression. Use the
 door sensor's trigger for a real door-event Flow; running the action by hand
 only tests the message. See [BLL coding](BLL-Coding) for all supported fields.
+
+![Illustration of a BLL time expression becoming a readable time in the log](images/bll-time.svg)
+
+*Illustration: BLL evaluates the time in the message when the logging action runs.*
 
 ## Log Advanced Triggers requests in order
 
@@ -57,6 +62,10 @@ test messages rather than private information.
    arrive in that order. In [App settings](App-Settings), filter **App** by
    `Queue test`. The receiver's log messages should be A, B and C in arrival
    order; the grid shows newest first, so read it from bottom to top.
+
+![Illustration showing the Sequential receiver's Text 1 token wired to the log Message field](images/sequential-flow.svg)
+
+*Illustration: the receiving Flow logs its Text 1 token; the newest-first grid shows C, B, then A.*
 
 Sequential waits for the receiving Flow's completion as reported by Homey's
 Flow engine. Engine and firmware behavior matters: test on your own Homey if

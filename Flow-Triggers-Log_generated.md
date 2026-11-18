@@ -30,3 +30,7 @@ Missing metadata produces an empty name and ID `-1`. The current name mapping co
 4. Run the test Flow. The second Flow should start and the notification should contain `Door test`.
 
 Avoid writing an unfiltered log message from this trigger back to the log: it can trigger itself repeatedly.
+
+![Illustration of an Entry Warning starting a Flow and passing its Log token to a notification](images/log-trigger.svg)
+
+*Illustration: the writing Flow creates the test entry; the receiving Flow sends a notification.*

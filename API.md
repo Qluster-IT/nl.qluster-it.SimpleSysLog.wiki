@@ -20,6 +20,10 @@ const result = await app.get({ path: '/' });
 console.log(result.logs);
 ```
 
+For the full file-backed query, use Better Logic Library and wait for log
+storage to be ready. In basic mode `GET /` can return the backlog as an array
+instead of the full response object.
+
 Add a message. The [community discussion](https://community.homey.app/t/simplify-code-api-call-syslog-and-option-to-send-log-to-timeline/89958) used an older API spelling; this version uses the current HomeyScript method. This writes to the log, not the Timeline:
 
 ```javascript
@@ -36,12 +40,17 @@ await app.put({
 });
 ```
 
+![Illustration of HomeyScript sending one message through the app API into the log](images/homeyscript-log.svg)
+
+*Illustration: the write call sends the message to Simple (Sys) Log; verify it in the app settings.*
+
 ## Endpoints
 
 Paths are relative to the app API.
 
 | Method | Path | Operation | Access |
 | --- | --- | --- | --- |
+| `GET` | `/api-ready` | Check whether app initialization is complete. | Homey authorization |
 | `GET` | `/` | Get log entries. The response is limited to about 900 KB. | Public |
 | `POST` | `/` | Query log entries with filters and paging. | Homey authorization |
 | `PUT` | `/addlog/` | Add a log entry. | Homey authorization |
@@ -55,6 +64,10 @@ Homey protects app API endpoints by default, but the current app manifest marks
 [Web API documentation](https://apps.developer.homey.app/advanced/web-api)
 explains that public endpoints can be called without an API token. The other
 routes above use Homey's normal app authorization.
+
+The readiness route returns `{ "ready": true }` after app initialization
+and does not wait for BLL's file storage. A request that needs that storage
+can still report that BLL is not ready.
 
 Because the public `GET /` route returns log data, do not store passwords,
 access tokens or other sensitive information in entries. Use Homey's API
@@ -139,11 +152,16 @@ const result = await app.post({
 console.log(result.logs);
 ```
 
-`GET /clearlog/` removes existing entries and the app then records a
-confirmation entry. Treat the endpoint as a destructive operation even though
-it uses `GET`.
+![Illustration of querying the first page of entries for the Entry group](images/api-query.svg)
+
+*Illustration: the request's `app` field narrows results to the group, while `skip` and `take` select a page.*
+
+`GET /clearlog/` removes existing entries. With file storage, the app then
+records a confirmation entry. Treat the endpoint as a destructive operation
+even though it uses `GET`.
 
 The download endpoint returns a temporary download reference. The app settings
-view handles the associated ready event; for most integrations, the
-[Flow export action](Flow-Actions) or a `POST /` query with `returnType` is
-simpler. Base64 output is encoded, not encrypted.
+view handles the associated ready event; the initial reference does not mean
+the file is ready. In an Advanced Flow use [Get log export URL](Flow-Actions-get_log_export_url)
+to receive a temporary local link after upload, or [Get the (whole) log](Flow-Actions-get_log)
+for file contents. Base64 output is encoded, not encrypted.

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="194" viewBox="0 0 350 194">
+  <title>Metadata on a grouped door-event entry</title>
+  <rect width="350" height="194" rx="14" fill="#f3f6fb"/>
+  <g font-family="system-ui,sans-serif" fill="#192638" font-size="14">
+    <text x="16" y="28" font-size="16" font-weight="700">Door opens → grouped log action</text>
+    <rect x="16" y="41" width="318" height="58" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <text x="30" y="64">Message: Front door opened</text>
+    <text x="30" y="85">Group: Entry · Severity: Notice</text>
+    <rect x="16" y="114" width="318" height="64" rx="8" fill="#fff1f4" stroke="#bc274a"/>
+    <text x="30" y="139" font-weight="700">In the settings grid</text>
+    <text x="30" y="161">App: Entry · Severity: Notice</text>
+  </g>
+</svg>

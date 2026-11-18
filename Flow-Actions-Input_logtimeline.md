@@ -12,3 +12,7 @@ This action has no output tokens. Timeline notification delivery depends on Home
 ## Example
 
 Use a door sensor's **opened** trigger. In Then, add this card with Message `Front door opened`. Save and open the door. Check both the Timeline and [App settings](App-Settings). Choose the grouped version to add a group and metadata.
+
+![Illustration comparing the app log and Timeline destinations](images/log-destinations.svg)
+
+*Illustration: this card sends the plain message to both destinations.*

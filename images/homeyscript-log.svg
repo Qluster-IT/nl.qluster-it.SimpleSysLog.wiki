@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="155" viewBox="0 0 350 155">
+  <title>Write a message from HomeyScript</title>
+  <rect width="350" height="155" rx="14" fill="#f3f6fb"/>
+  <g font-family="system-ui,sans-serif" fill="#192638" font-size="14">
+    <rect x="16" y="16" width="318" height="51" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <text x="30" y="39" font-weight="700">HomeyScript → Simple (Sys) Log API</text>
+    <text x="30" y="58">Send: Door opened · Group: Entry</text>
+    <rect x="16" y="86" width="318" height="52" rx="8" fill="#fff1f4" stroke="#bc274a"/>
+    <text x="30" y="109" font-weight="700">Check the settings grid</text>
+    <text x="30" y="129">Message: Door opened · App: Entry</text>
+  </g>
+</svg>

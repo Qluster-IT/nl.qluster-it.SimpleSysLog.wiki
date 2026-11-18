@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="174" viewBox="0 0 350 174">
+  <title>Import and apply a LogViewer template</title>
+  <rect width="350" height="174" rx="14" fill="#f3f6fb"/>
+  <g font-family="system-ui,sans-serif" fill="#192638" font-size="14">
+    <rect x="16" y="15" width="318" height="40" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <rect x="16" y="66" width="318" height="40" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <rect x="16" y="117" width="318" height="40" rx="8" fill="#fff1f4" stroke="#bc274a"/>
+    <text x="30" y="40">1. Paste the complete LogViewer TWF</text>
+    <text x="30" y="91">2. Read template → Review → Save</text>
+    <text x="30" y="142">3. Select it in the dashboard widget</text>
+  </g>
+</svg>

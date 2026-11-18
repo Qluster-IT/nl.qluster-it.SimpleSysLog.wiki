@@ -16,6 +16,10 @@
 
 ## Guides
 
+- [Log viewer widget](Log-Viewer)
+    - [Widget designer](Widget-Designer)
+    - [Widget templates (TWF)](Widget-Templates)
+    - [Android Web widget](Android-Web-Widget)
 - [Flow logging scripts](Flow-Logging-Scripts)
 - [Severity levels](Severities)
 - [Categories](Categories)

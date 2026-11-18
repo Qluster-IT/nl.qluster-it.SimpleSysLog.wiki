@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="216" viewBox="0 0 350 216">
+  <title>Widget filters and search operate in two stages</title>
+  <rect width="350" height="216" rx="14" fill="#f3f6fb"/>
+  <g font-family="system-ui,sans-serif" fill="#192638" font-size="14">
+    <text x="16" y="28" font-size="16" font-weight="700">1. Narrow the log query</text>
+    <rect x="16" y="41" width="318" height="64" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <text x="30" y="67">Level: Warning, Notice</text>
+    <text x="30" y="89">Date: 18 Nov through 18 Nov</text>
+    <path d="M172 111v17l-5-5m5 5 5-5" fill="none" stroke="#bc274a" stroke-width="2"/>
+    <text x="16" y="154" font-size="16" font-weight="700">2. Search the loaded entries</text>
+    <rect x="16" y="166" width="318" height="34" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <text x="30" y="188">Search: door opened</text>
+  </g>
+</svg>

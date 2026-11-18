@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="215" viewBox="0 0 350 215">
+  <title>Transfer a private address from Simple Sys Log to a Homey Web widget</title>
+  <rect width="350" height="215" rx="14" fill="#f3f6fb"/>
+  <g font-family="system-ui,sans-serif" fill="#192638" font-size="14">
+    <rect x="16" y="15" width="318" height="70" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <text x="30" y="40" font-weight="700">Simple Sys Log · link tile</text>
+    <text x="30" y="64">Copy Local or Automatic link</text>
+    <path d="M174 92v26l-5-5m5 5 5-5" fill="none" stroke="#bc274a" stroke-width="2"/>
+    <rect x="16" y="128" width="318" height="70" rx="8" fill="#fff1f4" stroke="#bc274a"/>
+    <text x="30" y="153" font-weight="700">Homey Web widget · log tile</text>
+    <text x="30" y="177">Paste privately → Save → Scroll</text>
+  </g>
+</svg>

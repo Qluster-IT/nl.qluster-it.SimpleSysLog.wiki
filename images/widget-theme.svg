@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="169" viewBox="0 0 350 169">
+  <title>The same card layout with two badge colors</title>
+  <rect width="350" height="169" rx="14" fill="#f3f6fb"/>
+  <g font-family="system-ui,sans-serif" fill="#192638" font-size="14">
+    <text x="16" y="29" font-size="16" font-weight="700">One design, two themes</text>
+    <rect x="16" y="45" width="151" height="104" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <rect x="183" y="45" width="151" height="104" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <text x="28" y="69" font-weight="700">Default</text>
+    <text x="195" y="69" font-weight="700">Kitchen colors</text>
+    <rect x="28" y="81" width="61" height="25" rx="6" fill="#e2e8f0"/>
+    <rect x="195" y="81" width="61" height="25" rx="6" fill="#c8eadf"/>
+    <text x="38" y="98">Entry</text><text x="205" y="98">Entry</text>
+    <text x="28" y="129">Door opened</text><text x="195" y="129">Door opened</text>
+  </g>
+</svg>

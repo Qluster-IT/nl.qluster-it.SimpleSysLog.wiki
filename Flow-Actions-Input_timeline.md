@@ -12,3 +12,7 @@ This action has no output tokens. If creating the notification fails, the app at
 ## Example
 
 Use a door sensor's **opened** trigger. In Then, enter `Front door opened` on this card. Save and open the door: check Homey's Timeline, not the log, for the message.
+
+![Illustration identifying which cards write to the Timeline and which write to the app log](images/log-destinations.svg)
+
+*Illustration: Timeline only sends the message to the Timeline, not the app log.*

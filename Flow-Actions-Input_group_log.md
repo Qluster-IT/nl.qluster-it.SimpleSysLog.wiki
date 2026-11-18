@@ -13,3 +13,7 @@ This action has no output tokens.
 ## Example
 
 Use a door sensor's **opened** trigger. In Then, add this card: Message `Front door opened`, App/group `Entry`, Severity **Notice**, Facility **Device**. Save and open the door. In [App settings](App-Settings), filter App by `Entry` and check the new message and metadata.
+
+![Illustration of an Entry group and Notice level in the log grid](images/door-event.svg)
+
+*Illustration: the group is shown in the App column.*

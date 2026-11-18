@@ -13,3 +13,7 @@ There are no arguments or output tokens. In file mode the app writes a fresh con
 > **Warning:** this permanently deletes the local log. Export anything you need first.
 
 Create a test Flow with this action, save it and run it once. Open [App settings](App-Settings): the old entries are gone and a new confirmation may be visible.
+
+![Illustration comparing complete and age-based cleanup](images/log-cleanup.svg)
+
+*Illustration: choose the full clear only when no older entries should remain.*

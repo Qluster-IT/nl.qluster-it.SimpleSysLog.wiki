@@ -28,6 +28,7 @@ Find every available card below. Labels may be translated in Homey.
 | [Add Something to the Timeline and the Log (grouped)](Flow-Actions-Input_group_logtimeline) | Write to both with optional group, severity and facility. |
 | [Add Something to the Timeline](Flow-Actions-Input_timeline) | Post a Timeline notification without a log entry. |
 | [Get the (whole) log](Flow-Actions-get_log) | Return the entire log as a token. |
+| [Get log export URL](Flow-Actions-get_log_export_url) | Return HTTP and HTTPS addresses for a temporary local export. |
 | [Clear log data older then (Days)](Flow-Actions-Clear_log_Older) | Remove older daily log files. |
 | [Clear the whole Log](Flow-Actions-Clear_log) | Delete all log entries. |
 
@@ -35,7 +36,11 @@ Find every available card below. Labels may be translated in Homey.
 
 ### Syslog client
 
-[Syslog client Flowcards](Syslog-client-Flowcards) · [Actions](Syslog-client-Flowcards-Actions)
+[Syslog client Flowcards](Syslog-client-Flowcards)
+
+#### Actions
+
+[Device action index](Syslog-client-Flowcards-Actions)
 
 | Card | Purpose |
 | --- | --- |
@@ -46,6 +51,8 @@ The [Syslog server](Syslog-server) has no device Flowcards.
 ## Related guides and examples
 
 - [First log and notification example](Getting-Started)
-- [Log Sequential requests](Examples#log-advanced-triggers-requests-in-order)
-- [Archive a log to FTP](Flow-Actions#archive-the-log-to-ftp)
-- [BLL coding](BLL-Coding) · [API](API) · [Flow logging scripts](Flow-Logging-Scripts)
+- [Flow examples](Examples)
+- [Archive a log to FTP](App-FTP-Client#archive-the-log-to-ftp)
+- [BLL coding](BLL-Coding)
+- [API](API)
+- [Flow logging scripts](Flow-Logging-Scripts)

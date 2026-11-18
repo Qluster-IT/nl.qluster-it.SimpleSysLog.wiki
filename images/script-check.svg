@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="160" viewBox="0 0 350 160">
+  <title>Safely review one disposable Flow</title>
+  <rect width="350" height="160" rx="14" fill="#f3f6fb"/>
+  <g font-family="system-ui,sans-serif" fill="#192638" font-size="14">
+    <text x="16" y="29" font-size="16" font-weight="700">Before using a Flow-editing script</text>
+    <rect x="16" y="44" width="318" height="99" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <text x="30" y="70">1. Back up your Flows</text>
+    <text x="30" y="97">2. Select one disposable Flow</text>
+    <text x="30" y="124">3. Review its cards and connections</text>
+  </g>
+</svg>

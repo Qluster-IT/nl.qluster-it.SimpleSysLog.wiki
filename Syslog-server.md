@@ -16,6 +16,10 @@ add the received entries to Simple (Sys) Log.
    want the received messages stored locally.
 4. Send a test message and check the log in the app settings.
 
+![Illustration of the Syslog server receiving an incoming message](images/syslog-directions.svg)
+
+*Illustration: follow the incoming route from an external sender to the log on Homey.*
+
 ## Settings
 
 | Setting | Purpose and default |

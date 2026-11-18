@@ -13,3 +13,7 @@ This action has no output tokens. When **Show group in Timeline** is enabled, th
 ## Example
 
 Use a door sensor's **opened** trigger. In Then, add this grouped card with Message `Front door opened`, App/group `Entry`, Severity **Notice**, Facility **Device**. Save and open the door. The log shows the group and metadata; with the setting enabled the Timeline shows `[Entry] Front door opened`.
+
+![Illustration comparing the app log and Timeline destinations](images/log-destinations.svg)
+
+*Illustration: the grouped card writes log metadata and can prefix the group in the Timeline.*

@@ -1,12 +1,12 @@
 # Simple (Sys) Log manual
 
-Simple (Sys) Log gives Homey Flows a persistent logbook for messages and events.
+Simple (Sys) Log gives Homey Flows a logbook for messages and events.
 Add entries from a Flow, optionally show them in Homey's Timeline, then review,
-filter and export the log from the app settings.
+filter and export the log from the app settings or read it on a dashboard.
 
 ![Overview of log sources and destinations](images/log-overview.svg)
 
-*Illustration: Flow, API and Syslog messages can enter the local log; exports and forwarding provide separate destinations.*
+*Illustration: Flow, API and Syslog messages can enter the local log; dashboards and app settings offer different ways to view them.*
 
 | I want to… | Start here |
 | --- | --- |
@@ -19,12 +19,17 @@ filter and export the log from the app settings.
 | Look up severity levels or categories | [Severity levels](Severities) · [Categories](Categories) |
 | Use dynamic text or export filenames with BLL | [BLL coding](BLL-Coding) |
 | Review, filter, export or retain log entries | [App settings](App-Settings) |
+| Show the log on a dashboard | [Log viewer widget](Log-Viewer) |
+| Change the layout or colors | [Widget designer](Widget-Designer) |
+| Import or share a widget template | [Widget templates (TWF)](Widget-Templates) |
+| Scroll the log in the Homey app on Android | [Android Web widget](Android-Web-Widget) |
+| Pass a download address to another Flow card | [Get log export URL](Flow-Actions-get_log_export_url) |
 | Read or write log entries from a script or another app | [API reference](API) |
 | Fix a logging or settings issue | [Troubleshooting](Troubleshooting) |
 
 ## What can I do?
 
-- Add messages to a persistent log from a Flow.
+- Add messages from a Flow and store them in daily files with Better Logic Library.
 - Group entries and attach severity and category (Syslog facility) values.
 - Add a message to the log, Homey's Timeline, or both.
 - Start another Flow when a log entry is generated.
@@ -32,6 +37,7 @@ filter and export the log from the app settings.
 - Send selected or routine Homey log entries to an external Syslog receiver.
 - Receive Syslog messages from other devices into the Simple (Sys) Log.
 - Review entries in the app settings, including new entries as they arrive.
+- Search and filter recent entries on a dashboard, with optional paging.
 - Export the complete log as CSV, Excel or JSON.
 - Clear the complete log or remove older entries.
 
@@ -56,7 +62,8 @@ the app's logging actions; see [Getting started](Getting-Started).
 
 Better Logic Library (BLL) is optional for basic logging. Without its settings
 assets, the app provides a simpler view of the temporary backlog and basic controls. Installing
-BLL enables the full settings interface and BLL-coded text fields. You can use
+BLL enables persistent file storage, the full settings interface, the log
+viewer widget and BLL-coded text fields. You can use
 ordinary text and Homey Flow tokens without making BLL a prerequisite. See
 [BLL coding](BLL-Coding) for supported fields and examples.
 

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="186" viewBox="0 0 350 186">
+  <title>Send A, B and C to a Sequential receiver and read the log newest-first</title>
+  <rect width="350" height="186" rx="14" fill="#f3f6fb"/>
+  <g font-family="system-ui,sans-serif" fill="#192638" font-size="14">
+    <text x="16" y="27" font-size="16" font-weight="700">Requests: A → B → C</text>
+    <rect x="16" y="42" width="318" height="59" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <text x="30" y="65">Sequential receiver: demo-queue</text>
+    <text x="30" y="86" fill="#8a1633">Text 1 token → Log Message</text>
+    <rect x="16" y="114" width="318" height="55" rx="8" fill="#fff1f4" stroke="#bc274a"/>
+    <text x="30" y="138" font-weight="700">Grid: filter App to Queue test</text>
+    <text x="30" y="158">Newest first: C, B, A</text>
+  </g>
+</svg>

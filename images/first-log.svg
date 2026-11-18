@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="184" viewBox="0 0 350 184">
+  <title>Trigger a Flow, write one message, then verify the log</title>
+  <rect width="350" height="184" rx="14" fill="#f3f6fb"/>
+  <g font-family="system-ui,sans-serif" fill="#192638" font-size="14">
+    <rect x="16" y="15" width="318" height="36" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <text x="30" y="38">When: your event occurs</text>
+    <rect x="16" y="62" width="318" height="58" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <text x="30" y="85" font-weight="700">Then: Add Something to the Log</text>
+    <text x="30" y="106">Message: My first log entry</text>
+    <rect x="16" y="131" width="318" height="36" rx="8" fill="#fff1f4" stroke="#bc274a"/>
+    <text x="30" y="154">App settings: My first log entry</text>
+  </g>
+</svg>

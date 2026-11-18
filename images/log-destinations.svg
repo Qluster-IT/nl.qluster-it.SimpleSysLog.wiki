@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="350" height="168" viewBox="0 0 350 168">
+  <title>Choose where a Flow message goes</title>
+  <rect width="350" height="168" rx="14" fill="#f3f6fb"/>
+  <g font-family="system-ui,sans-serif" fill="#192638" font-size="14">
+    <text x="16" y="28" font-size="16" font-weight="700">Where your message goes</text>
+    <rect x="16" y="43" width="318" height="108" rx="8" fill="#fff" stroke="#adbbcc"/>
+    <text x="30" y="69">Log only → App log</text>
+    <text x="30" y="98">Timeline and Log → Both</text>
+    <text x="30" y="127">Timeline only → Timeline</text>
+    <path d="M29 79h287m-287 29h287" stroke="#d7dee8"/>
+  </g>
+</svg>

@@ -6,6 +6,10 @@
 
 - [Missing log entry](#a-flow-ran-but-i-cannot-see-an-entry) · [Trigger](#my-trigger-did-not-start) · [Timeline](#the-group-is-missing-from-the-timeline)
 - [Settings and cleanup](#the-settings-screen-is-a-basic-log-view) · [Client](#a-syslog-client-cannot-send-a-message) · [Server](#the-syslog-server-does-not-receive-messages)
+- [Dashboard](#the-dashboard-widget-has-no-matching-entries)
+- [Android](#the-android-web-widget-is-blank-or-its-link-is-invalid)
+- [Templates](#a-template-will-not-import-or-copy)
+- [Downloads](#the-export-did-not-download)
 
 ## A Flow ran but I cannot see an entry
 
@@ -33,7 +37,7 @@ Timeline-and-log action.
 
 ## A cleared log immediately shows an entry
 
-After clearing, the app writes a confirmation entry. The existing entries are
+After clearing the file-backed log, the app writes a confirmation entry. The existing entries are
 removed; the new row confirms the clear action.
 
 ## The settings screen is a basic log view
@@ -81,3 +85,42 @@ See [Syslog server](Syslog-server) for receiver configuration details. Send a fr
 ## Logs immediately after a restart are missing
 
 Apps may need time to start. Add a short delay before the logging action in your startup Flow, run a controlled restart test, and increase it if needed. [RogerSt's community example](https://community.homey.app/t/homey-pro-restart-history/103742/10) used 30 seconds; your Homey may need a different delay.
+
+## The dashboard widget has no matching entries
+
+1. Verify that BLL is installed and running and a fresh test entry is in the
+   full log grid. If the widget is still starting, let it finish loading.
+2. Clear **Search**, **Level** and **Date**, set **Minimum severity** to
+   **Debug**, and clear any facility, app/group or hostname restrictions.
+3. If a custom design or theme was deleted, select **Default** for that
+   setting. Return to the newest page or reopen the widget and check again.
+   Search checks one loaded page at a time; it does not search older pages.
+
+## The Android Web widget is blank or its link is invalid
+
+Check that you pasted the whole address into a Homey **Web** widget, not a
+second Simple Sys Log tile. A **Local link** needs the home network. Try a
+fresh **Automatic link** if you also need remote access. If links were reset,
+reload the source tile, copy a fresh address and replace it in every affected
+Web widget. Confirm that a newly logged message appears. See the
+[Android setup and link reset](Android-Web-Widget).
+
+## A template will not import or copy
+
+Copy the whole TWF and check that it is for **SimpleSysLog / LogViewer**.
+Choose a new name if an item already uses the imported name. If the
+forum post did not copy, try **Copy post and images** from an HTTPS
+connection, or follow the manual-copy instructions shown in settings.
+In the forum, use the rich-text editor to paste images. See
+[Widget templates](Widget-Templates).
+
+## The export did not download
+
+Confirm that the full log grid works and Better Logic Library is running.
+Check the browser's downloads and whether opening another tab was blocked.
+Try again from the home network; for remote exports, check
+[BLL's File Server settings](https://github.com/Qluster-IT/nl.qluster-it.BetterLogicLibrary/wiki/App-Settings#file-server).
+If the app reports skipped entries, inspect the downloaded file: it may be
+usable but incomplete. If a **Local URL** or **Local (SSL) URL** from a Flow
+no longer works, confirm you are on a network that can reach Homey and have
+the Flow generate a fresh export. See [Get log export URL](Flow-Actions-get_log_export_url).
