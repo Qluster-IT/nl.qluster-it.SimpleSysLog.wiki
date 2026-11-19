@@ -16,6 +16,6 @@ With the device's local-copy option on, an explicit action also writes a local e
 2. Create a test Flow and add this device action. Select the client; set Message to `Door test`, App/group to `Entry`, Severity to **Notice**, Facility to **Device**.
 3. Run the Flow. Check the receiver for the message; if local copying is enabled, check [App settings](App-Settings) too. If missing, follow [troubleshooting](Troubleshooting#a-syslog-client-cannot-send-a-message).
 
-![Illustration of a Flow sending an outgoing message to an external Syslog receiver](images/syslog-directions.svg)
+![The actual Syslog client and Syslog server choices in Homey](images/syslog-directions-browser.png)
 
-*Illustration: the receiver is the primary destination for this device action.*
+*The actual Syslog client and Syslog server choices in Homey. Choose the role described on this page; no device was added.*

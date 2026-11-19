@@ -40,9 +40,9 @@ await app.put({
 });
 ```
 
-![Illustration of HomeyScript sending one message through the app API into the log](images/homeyscript-log.svg)
+![The actual HomeyScript setup screen on the test Homey](images/homeyscript-log-browser.png)
 
-*Illustration: the write call sends the message to Simple (Sys) Log; verify it in the app settings.*
+*The actual HomeyScript setup screen on the test Homey. Install HomeyScript before using the code on this page; no script was installed or run for this capture.*
 
 ## Endpoints
 
@@ -152,9 +152,9 @@ const result = await app.post({
 console.log(result.logs);
 ```
 
-![Illustration of querying the first page of entries for the Entry group](images/api-query.svg)
+![The actual log-viewer menu lists the available log fields and export formats](images/settings-grid-browser.png)
 
-*Illustration: the request's `app` field narrows results to the group, while `skip` and `take` select a page.*
+*The actual log-viewer menu lists the available log fields and export formats. Use the API filters below to select entries in code.*
 
 `GET /clearlog/` removes existing entries. With file storage, the app then
 records a confirmation entry. Treat the endpoint as a destructive operation

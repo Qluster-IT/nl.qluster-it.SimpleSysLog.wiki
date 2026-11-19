@@ -39,9 +39,9 @@ skipped, the app records the count in diagnostics; the URL can still succeed.
    in a browser and confirm the CSV contains your test entry. For a permanent
    archive, save the file itself, not just its URL.
 
-![Illustration of the CSV action passing a Local SSL URL on success and a separate error path](images/export-url-flow.svg)
+![Simple (Sys) Log Flow card example: Example: hand a local CSV link to the next card](images/export-url-flow-browser.png)
 
-*Illustration: pass the URL token to the next card only after the export succeeds.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 For file contents instead, use [Get the (whole) log](Flow-Actions-get_log).
 For a manual download, use [App settings](App-Settings#export).

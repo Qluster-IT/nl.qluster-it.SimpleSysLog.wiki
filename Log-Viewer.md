@@ -22,9 +22,9 @@ on Homey Cloud. A dashboard widget is separate from the log grid in app settings
    and confirm the test entry appears. For scrolling in the Homey Android app,
    [use the Web widget setup](Android-Web-Widget) instead.
 
-![Illustration of the steps from a test entry to the dashboard viewer](images/widget-setup.svg)
+![The actual Simple (Sys) Log designer preview, rendered at 350 pixels wide in Light mode](images/widget-setup-browser.png)
 
-*Illustration: confirm one entry in app settings before looking for it on the dashboard.*
+*The actual Simple (Sys) Log designer preview, rendered at 350 pixels wide in Light mode. These are the app preview entries, not live household messages.*
 
 ## Widget settings
 
@@ -56,9 +56,9 @@ on Homey Cloud. A dashboard widget is separate from the log grid in app settings
    If you don't find an older entry, clear the search and narrow the dates or
    try another page, then search again.
 
-![Illustration of Level and Date narrowing log results before search scans the loaded page](images/widget-filters.svg)
+![The actual filter controls in the app widget preview at 350 pixels wide](images/widget-filters-browser.png)
 
-*Illustration: Level and Date narrow the log query; search scans only the entries the widget loaded.*
+*The actual filter controls in the app widget preview at 350 pixels wide. The preview uses the app sample entries.*
 
 Level and Date apply to new entries as well as the initial view. They are
 remembered per widget instance, independently of widget settings. With
@@ -82,9 +82,9 @@ older results. Without paging, the widget keeps only the configured number of ma
 newest entries. When new entries arrive at the top, the viewer follows them if
 you are near the top and otherwise tries to keep your current reading position.
 
-![Illustration of two ten-entry pages with Previous and Next navigation](images/widget-paging.svg)
+![The actual widget preview and Previous/Next controls at 350 pixels wide](images/widget-paging-browser.png)
 
-*Illustration: Next moves to older entries; a new Level or Date filter starts the view at page one.*
+*The actual widget preview and Previous/Next controls at 350 pixels wide. These are the app preview entries.*
 
 Next: [make a custom design](Widget-Designer), [import a TWF](Widget-Templates),
 or [set up scrolling on Android](Android-Web-Widget).

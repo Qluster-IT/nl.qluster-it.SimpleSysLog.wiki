@@ -18,9 +18,9 @@ viewer. The first entry below works in the basic view without BLL.
 4. Save and enable the Flow, then trigger it once.
 5. Open Simple (Sys) Log's app settings and look for `My first log entry`.
 
-![Illustration of a manual or device trigger writing one message to the app log](images/first-log.svg)
+![Simple (Sys) Log Flow card example: Example](images/first-log-browser.png)
 
-*Illustration: the writing card is in Then; the resulting message appears in the log view.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 To keep entries easy to find, use a consistent group name. The group is shown
 as the **App** value in the log viewer. If you also want severity and facility
@@ -35,9 +35,9 @@ metadata, choose an action that has those optional fields.
 4. Save the Flow, open the door to test it, and filter the settings view by
    `Entry` to find the entry.
 
-![Illustration of the grouped door action and the resulting Entry row](images/door-event.svg)
+![Simple (Sys) Log Flow card example: Example](images/door-event-browser.png)
 
-*Illustration: the Flow's group becomes App in the grid, while Notice remains the entry's severity.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 ## Choose where the message goes
 
@@ -47,9 +47,9 @@ metadata, choose an action that has those optional fields.
 - **Grouped log:** use **Add Something to the Simple Log** and fill in the
   optional group, severity and facility fields.
 
-![Illustration showing which Flow actions write to the log, the Timeline or both](images/log-destinations.svg)
+![Simple (Sys) Log Flow card example: Example](images/log-destinations-browser.png)
 
-*Illustration: use the card that sends the message to the destination you intend.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 The grouped Timeline-and-log action adds the group to both destinations. The
 app setting **Show group in Timeline** controls whether the group is prefixed
@@ -61,9 +61,9 @@ the **When** section. For example, filter it to group `Entry` and severity
 token. The trigger reacts to new entries; it does not replay entries that were
 already in the log.
 
-![Illustration of the separate writer and receiver Flows used for a log notification](images/log-trigger.svg)
+![Simple (Sys) Log Flow card example: Example](images/log-trigger-browser.png)
 
-*Illustration: the writing Flow provides the matching group and level; the receiving Flow uses the Log token.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 ## Severity and category
 

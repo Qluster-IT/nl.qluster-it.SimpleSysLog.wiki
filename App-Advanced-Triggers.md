@@ -15,9 +15,9 @@ measure actual speaker playback.
 3. Pass the receiver's **Text 1** token into the logging action's **Message**.
 4. Use a recognizable group and compare the harmless A/B/C test messages.
 
-![Illustration of the Text 1 token passed to Simple (Sys) Log](images/sequential-flow.svg)
+![The actual logging action, shown on its own in a saved, disabled example](images/door-event-browser.png)
 
-*Illustration: the log receives the text passed to the Sequential receiver.*
+*The actual logging action, shown on its own in a saved, disabled example. Connect the Advanced Triggers side as described on this page; this card has not been run.*
 
 The grid is newest-first, so read bottom-to-top for arrival order.
 Queue behavior depends on Homey's reported Flow completion and firmware.

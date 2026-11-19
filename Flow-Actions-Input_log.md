@@ -13,6 +13,6 @@ This action has no output tokens.
 
 Create a Flow with a door sensor's **opened** trigger. In Then, add this card and enter `Front door opened`. Save, open the door and look for the text in [App settings](App-Settings). Use the grouped action if you want to filter by group.
 
-![Illustration of a trigger and an ungrouped log action](images/first-log.svg)
+![Simple (Sys) Log Flow card example: Example](images/first-log-browser.png)
 
-*Illustration: your message is written to app settings without needing additional arguments.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*

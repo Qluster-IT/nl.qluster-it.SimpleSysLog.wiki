@@ -49,9 +49,9 @@ Text matching is case-insensitive and finds partial matches.
 Filters narrow the displayed page; they do not delete or change log entries.
 Clear a filter to show entries that it was hiding.
 
-![Illustration of the settings grid filters and menu routes](images/settings-grid.svg)
+![The actual log-viewer menu, including Settings, exports and column choices.](images/settings-grid-browser.png)
 
-*Illustration: use column filters to narrow the grid; use its menu to reach General or Widgets settings.*
+*The actual log-viewer menu, including Settings, exports and column choices.*
 
 ### Refresh and display
 
@@ -87,9 +87,9 @@ successful upload. If the file did not open, see [export troubleshooting](Troubl
 If a later Flow card needs a download address rather than file contents, use
 [Get log export URL](Flow-Actions-get_log_export_url).
 
-![Illustration contrasting a filtered grid with an export of the whole log](images/settings-export.svg)
+![The actual export filename settings and Include UTC in Excel option.](images/settings-export-browser.png)
 
-*Illustration: visible rows and exported rows are separate; an export isn't limited to the grid's filters.*
+*The actual export filename settings and Include UTC in Excel option.*
 
 ## Retention and Timeline
 
@@ -109,9 +109,9 @@ A full clear of the file-backed log writes a confirmation entry. Age-based
 cleanup can also add a note when it removes old logbooks. See
 [Flow actions](Flow-Actions) for manual cleanup.
 
-![Illustration comparing an empty retention field with a seven-day setting](images/settings-retention.svg)
+![The actual log-retention setting](images/settings-retention-browser.png)
 
-*Illustration: leave the field empty to disable automatic cleanup, or enter a number and save. Seven keeps today and seven earlier calendar days.*
+*The actual log-retention setting. No settings were changed or saved.*
 
 ## Widgets and Android links
 

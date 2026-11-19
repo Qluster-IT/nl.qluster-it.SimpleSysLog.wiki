@@ -31,6 +31,6 @@ Missing metadata produces an empty name and ID `-1`. The current name mapping co
 
 Avoid writing an unfiltered log message from this trigger back to the log: it can trigger itself repeatedly.
 
-![Illustration of an Entry Warning starting a Flow and passing its Log token to a notification](images/log-trigger.svg)
+![Simple (Sys) Log Flow card example: Example](images/log-trigger-browser.png)
 
-*Illustration: the writing Flow creates the test entry; the receiving Flow sends a notification.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*

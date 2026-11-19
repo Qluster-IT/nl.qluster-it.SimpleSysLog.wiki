@@ -8,9 +8,9 @@ The [community topic](https://community.homey.app/t/app-pro-simple-sys-log-use-t
 
 Back up the Flows first. Read the script and its latest discussion, select a single disposable test Flow, and check its result before expanding the selection. Scripts and Homey's API can change; an old script is not a guarantee of compatibility. For a safer first step, [add a logging action manually](Getting-Started#add-your-first-log-entry).
 
-![Illustration of checking a single disposable Flow before widening a script's scope](images/script-check.svg)
+![An actual logging card in a saved, disabled example Flow](images/first-log-browser.png)
 
-*Illustration: back up and inspect one test Flow before using a script on additional Flows.*
+*An actual logging card in a saved, disabled example Flow. Inspect a disposable Flow before allowing a script to change its cards.*
 
 ## Remove Flow cards
 
@@ -18,6 +18,6 @@ Back up the Flows first. Read the script and its latest discussion, select a sin
 
 After testing, check the Flow and [log view](App-Settings).
 
-![Illustration of checking a cleanup script's selected targets before applying changes](images/script-remove.svg)
+![An actual logging card of the kind a cleanup script can remove](images/first-log-browser.png)
 
-*Illustration: review a dry run if the script offers one; after applying it, check the remaining cards and connections.*
+*An actual logging card of the kind a cleanup script can remove. Check the script selection and back up your Flows first; this example has not been run.*

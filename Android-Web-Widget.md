@@ -25,9 +25,9 @@ file-backed log.
    Android, and scroll the log. If needed, use more entries per page or leave
    paging off for a longer scroll within the newest entries.
 
-![Illustration showing a native widget generating a private address for a Homey Web widget](images/android-web-widget.svg)
+![The actual Android links controls in Simple (Sys) Log settings](images/android-web-widget-browser.png)
 
-*Illustration: copy the address from the link tile, but read and scroll the log in the separate Web tile.*
+*The actual Android links controls in Simple (Sys) Log settings. Create your widget link as described on this page; no link was reset.*
 
 ## What the link remembers
 
@@ -56,9 +56,9 @@ Open the app's log grid, choose **Settings → General**, and find
 from each native source widget and update the corresponding Web widget address.
 If the link tile was already open, reopen or reload it before copying.
 
-![Illustration of resetting all old Android links and restoring each Web widget with a new link](images/android-reset.svg)
+![The actual Reset Android links control](images/android-reset-browser.png)
 
-*Illustration: one reset stops every old address; each Web widget needs a replacement.*
+*The actual Reset Android links control. Resetting invalidates existing links; it was not pressed for this screenshot.*
 
 Next: [check date, level and search behavior](Log-Viewer#filter-and-search) or
 [troubleshoot a Web widget link](Troubleshooting#the-android-web-widget-is-blank-or-its-link-is-invalid).

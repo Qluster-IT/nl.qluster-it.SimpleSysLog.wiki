@@ -13,9 +13,9 @@ Normal Flow logging does not need HomeyScript.
 3. Start with a read, then add one harmless message using the provided example.
 4. Check the entry in [app settings](App-Settings).
 
-![Illustration of the optional HomeyScript connection to the app log](images/homeyscript-log.svg)
+![The actual HomeyScript setup screen on the test Homey](images/homeyscript-log-browser.png)
 
-*Illustration: HomeyScript writes through the app API; the example does not need a separate Flow logging card.*
+*The actual HomeyScript setup screen on the test Homey. Install HomeyScript before using the code on this page; no script was installed or run for this capture.*
 
 Use the API's current methods and routes. Adding a log entry through the
 documented API example does not automatically send it to the Timeline.

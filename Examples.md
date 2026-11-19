@@ -27,9 +27,9 @@ contain the time when the action ran, rather than the expression. Use the
 door sensor's trigger for a real door-event Flow; running the action by hand
 only tests the message. See [BLL coding](BLL-Coding) for all supported fields.
 
-![Illustration of a BLL time expression becoming a readable time in the log](images/bll-time.svg)
+![Simple (Sys) Log Flow card example: Expression format](images/bll-time-browser.png)
 
-*Illustration: BLL evaluates the time in the message when the logging action runs.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 ## Log Advanced Triggers requests in order
 
@@ -63,9 +63,9 @@ test messages rather than private information.
    `Queue test`. The receiver's log messages should be A, B and C in arrival
    order; the grid shows newest first, so read it from bottom to top.
 
-![Illustration showing the Sequential receiver's Text 1 token wired to the log Message field](images/sequential-flow.svg)
+![The actual logging action, shown on its own in a saved, disabled example](images/door-event-browser.png)
 
-*Illustration: the receiving Flow logs its Text 1 token; the newest-first grid shows C, B, then A.*
+*The actual logging action, shown on its own in a saved, disabled example. Connect the Advanced Triggers side as described on this page; this card has not been run.*
 
 Sequential waits for the receiving Flow's completion as reported by Homey's
 Flow engine. Engine and firmware behavior matters: test on your own Homey if

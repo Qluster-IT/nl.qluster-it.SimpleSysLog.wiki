@@ -14,6 +14,6 @@ This action has no output tokens.
 
 Use a door sensor's **opened** trigger. In Then, add this card: Message `Front door opened`, App/group `Entry`, Severity **Notice**, Facility **Device**. Save and open the door. In [App settings](App-Settings), filter App by `Entry` and check the new message and metadata.
 
-![Illustration of an Entry group and Notice level in the log grid](images/door-event.svg)
+![Simple (Sys) Log Flow card example: Example](images/door-event-browser.png)
 
-*Illustration: the group is shown in the App column.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*

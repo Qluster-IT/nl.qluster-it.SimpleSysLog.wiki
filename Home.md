@@ -4,9 +4,9 @@ Simple (Sys) Log gives Homey Flows a logbook for messages and events.
 Add entries from a Flow, optionally show them in Homey's Timeline, then review,
 filter and export the log from the app settings or read it on a dashboard.
 
-![Overview of log sources and destinations](images/log-overview.svg)
+![Simple (Sys) Log Flow card example: Simple (Sys) Log manual](images/log-overview-browser.png)
 
-*Illustration: Flow, API and Syslog messages can enter the local log; dashboards and app settings offer different ways to view them.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 | I want to… | Start here |
 | --- | --- |

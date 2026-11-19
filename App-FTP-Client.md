@@ -25,9 +25,9 @@ Keep Better Logic Library running for the file-backed export.
 4. Download the file from the destination and confirm it opens and contains
    your test entry. Only then add a schedule such as once a day.
 
-![Illustration of the Log token carrying an Excel workbook into the FTP Client File field](images/ftp-archive.svg)
+![Simple (Sys) Log Flow card example: Archive the log to FTP](images/ftp-archive-browser.png)
 
-*Illustration: FTP Client receives the export's Base64 Log token as File, not a local download URL.*
+*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
 
 For CSV or JSON choose the corresponding **(base64)** format and match the
 extension. Each run exports the whole log, not just what changed. For separate

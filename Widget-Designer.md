@@ -22,9 +22,9 @@ colors. A dashboard widget can use any combination.
 4. Edit your dashboard widget, choose `Kitchen log` under **Design**, and
    leave **Theme** on **Default** to verify just the layout change.
 
-![Illustration showing the path from a Journal copy to a dashboard design selection](images/widget-designer.svg)
+![The actual Designs controls and widget preview in Simple (Sys) Log settings](images/widget-designer-browser.png)
 
-*Illustration: duplicate and save a layout first, then select that saved design on the dashboard.*
+*The actual Designs controls and widget preview in Simple (Sys) Log settings. Built-in designs must be copied before editing.*
 
 ## Make a matching theme
 
@@ -36,9 +36,9 @@ colors. A dashboard widget can use any combination.
 3. Check both preview modes, **Save**, then pick `Kitchen colors` as the
    dashboard widget's **Theme** without changing its design.
 
-![Illustration contrasting an unchanged layout with a custom badge color](images/widget-theme.svg)
+![The actual Themes controls in Simple (Sys) Log settings, shown in Light mode.](images/widget-theme-browser.png)
 
-*Illustration: the selected design stays the same when you change only the theme.*
+*The actual Themes controls in Simple (Sys) Log settings, shown in Light mode.*
 
 ## What you can edit
 

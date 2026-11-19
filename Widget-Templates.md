@@ -19,9 +19,9 @@ templates for other apps or widget families are not interchangeable.
 4. In the dashboard widget's settings, select the newly saved item under
    **Design**, **Theme**, or both. Check that the log still shows your entries.
 
-![Illustration of copying an entire LogViewer TWF, reviewing it and applying the saved item](images/twf-import.svg)
+![The actual template import controls](images/twf-import-browser.png)
 
-*Illustration: importing adds choices to the designer; it does not switch an existing dashboard widget for you.*
+*The actual template import controls. Paste a TWF template here to review it; no template was imported.*
 
 ## Create or share a template
 
@@ -39,9 +39,9 @@ templates for other apps or widget families are not interchangeable.
    wait for both images to upload. Copying just the TWF replaces the copied
    forum post; copy the post again before using the forum shortcut.
 
-![Illustration showing two outputs from Create TWF: template text and a post with two previews](images/twf-export.svg)
+![The actual template export controls](images/twf-export-browser.png)
 
-*Illustration: copy the TWF for installation elsewhere, or copy the whole post to include the light and dark previews.*
+*The actual template export controls. Select a saved custom design or theme first; built-in items must be copied before they can be exported.*
 
 ## Browse the Widget Exchange
 
@@ -53,9 +53,9 @@ templates from the [Simple (Sys) Log exchange topic](https://community.homey.app
 An empty catalog can mean no valid templates have been posted; you can still
 export a TWF and import it directly. Follow the topic's posting guidance.
 
-![Illustration of the Widget Exchange controls for finding and previewing community templates](images/twf-catalog.svg)
+![The actual community template catalog controls](images/twf-catalog-browser.png)
 
-*Illustration: search or sort the list, turn on previews to compare results, and refresh to check for new entries.*
+*The actual community template catalog controls. The catalog was empty when captured.*
 
 Next: [apply the saved design or theme](Log-Viewer#widget-settings) or
 [troubleshoot a failed import](Troubleshooting#a-template-will-not-import-or-copy).
