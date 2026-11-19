@@ -45,17 +45,26 @@ templates for other apps or widget families are not interchangeable.
 
 ## Browse the Widget Exchange
 
-Open **Templates** inside the Templates screen. Search or sort the list, use
-favorites to keep track of designs you like, and toggle previews for a visual
-comparison. The sort choices are **Newest**, **Oldest**, **Name**, **Likes**,
-and **Favorites**. Your selected order is saved and restored the next time you
-open the catalog; **Newest** is used when no saved order is available.
+1. In **Settings → Widgets**, open **Templates**, then select **Templates**
+   again to browse the catalog.
+2. Search by title, description or author. Use the star beside a template to
+   add or remove a favorite. Sort by **Newest**, **Oldest**, **Name**,
+   **Likes**, or **Favorites**. The chosen order is saved; **Newest** is the
+   default.
+3. Use **Show previews** to compare collapsed entries. Select a template's
+   title to expand its author, likes, description, posted images and actions.
+   The expanded entry shows those details instead of its live preview; other
+   previews remain visible. Your preview preference is saved.
+4. Choose **Import** on an expanded entry. Review the design and theme, select
+   the parts you want, and **Save** before choosing them on your widget. Use
+   **View post** to see the original community post.
 
-Use **Refresh** to reload community entries and open a template's source post
-for context. The app reads and validates templates from the
+Use **Refresh** to reload community entries. The app reads and validates
+templates from the
 [Simple (Sys) Log exchange topic](https://community.homey.app/t/162351).
-An empty catalog can mean no valid templates have been posted; you can still
-export a TWF and import it directly. Follow the topic's posting guidance.
+If there are no matching templates, clear the search and refresh. The catalog
+may also be empty if no valid templates have been posted; you can still export
+a TWF and import it directly. Follow the topic's posting guidance.
 
 When a template includes images, select an image to open it larger. Use the
 plus/minus buttons to zoom from 100% up to 500%; on touchscreens, pinch to zoom.
