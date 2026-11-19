@@ -13,6 +13,4 @@ This action has no output tokens. If creating the notification fails, the app at
 
 Use a door sensor's **opened** trigger. In Then, enter `Front door opened` on this card. Save and open the door: check Homey's Timeline, not the log, for the message.
 
-![Simple (Sys) Log Flow card example: Example](images/log-destinations-browser.png)
-
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+![Flow action for adding a message to the Homey Timeline](images/log-destinations-browser.png)

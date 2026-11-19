@@ -22,9 +22,9 @@ colors. A dashboard widget can use any combination.
 4. Edit your dashboard widget, choose `Kitchen log` under **Design**, and
    leave **Theme** on **Default** to verify just the layout change.
 
-![The actual Designs controls and widget preview in Simple (Sys) Log settings](images/widget-designer-browser.png)
+![Design controls and widget preview in Simple (Sys) Log settings](images/widget-designer-browser.png)
 
-*The actual Designs controls and widget preview in Simple (Sys) Log settings. Built-in designs must be copied before editing.*
+*Design controls and a live preview; built-in designs must be copied before editing.*
 
 ## Make a matching theme
 
@@ -36,9 +36,9 @@ colors. A dashboard widget can use any combination.
 3. Check both preview modes, **Save**, then pick `Kitchen colors` as the
    dashboard widget's **Theme** without changing its design.
 
-![The actual Themes controls in Simple (Sys) Log settings, shown in Light mode.](images/widget-theme-browser.png)
+![Theme controls in Simple (Sys) Log settings, shown in Light mode](images/widget-theme-browser.png)
 
-*The actual Themes controls in Simple (Sys) Log settings, shown in Light mode.*
+*Theme controls in Simple (Sys) Log settings, shown in Light mode.*
 
 ## What you can edit
 

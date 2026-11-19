@@ -13,6 +13,4 @@ This action has no output tokens. Timeline notification delivery depends on Home
 
 Use a door sensor's **opened** trigger. In Then, add this card with Message `Front door opened`. Save and open the door. Check both the Timeline and [App settings](App-Settings). Choose the grouped version to add a group and metadata.
 
-![Simple (Sys) Log Flow card example: Example](images/log-destinations-browser.png)
-
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+![Flow action for adding a message to the log and Timeline](images/log-destinations-browser.png)

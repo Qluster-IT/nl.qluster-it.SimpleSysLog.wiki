@@ -22,9 +22,9 @@ on Homey Cloud. A dashboard widget is separate from the log grid in app settings
    and confirm the test entry appears. For scrolling in the Homey Android app,
    [use the Web widget setup](Android-Web-Widget) instead.
 
-![The actual Simple (Sys) Log designer preview, rendered at 350 pixels wide in Light mode](images/widget-setup-browser.png)
+![Simple (Sys) Log designer preview in Light mode](images/widget-setup-browser.png)
 
-*The actual Simple (Sys) Log designer preview, rendered at 350 pixels wide in Light mode. These are the app preview entries, not live household messages.*
+*Light-mode designer preview with sample entries, not live log messages.*
 
 ## Widget settings
 
@@ -56,9 +56,9 @@ on Homey Cloud. A dashboard widget is separate from the log grid in app settings
    If you don't find an older entry, clear the search and narrow the dates or
    try another page, then search again.
 
-![The actual filter controls in the app widget preview at 350 pixels wide](images/widget-filters-browser.png)
+![Filter controls in the widget preview](images/widget-filters-browser.png)
 
-*The actual filter controls in the app widget preview at 350 pixels wide. The preview uses the app sample entries.*
+*Filter controls for Level and Date, shown with sample entries in the widget preview.*
 
 Level and Date apply to new entries as well as the initial view. They are
 remembered per widget instance, independently of widget settings. With
@@ -82,9 +82,9 @@ older results. Without paging, the widget keeps only the configured number of ma
 newest entries. When new entries arrive at the top, the viewer follows them if
 you are near the top and otherwise tries to keep your current reading position.
 
-![The actual widget preview and Previous/Next controls at 350 pixels wide](images/widget-paging-browser.png)
+![Widget preview with Previous and Next paging controls](images/widget-paging-browser.png)
 
-*The actual widget preview and Previous/Next controls at 350 pixels wide. These are the app preview entries.*
+*Widget preview with Previous and Next controls and sample entries.*
 
 Next: [make a custom design](Widget-Designer), [import a TWF](Widget-Templates),
 or [set up scrolling on Android](Android-Web-Widget).

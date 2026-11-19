@@ -54,9 +54,7 @@ pattern for its default Excel, CSV and JSON export filenames.
 You can also insert Homey Flow tokens in supported message fields using Homey's
 token picker. BLL expressions can be part of the same text as those tokens.
 
-![Simple (Sys) Log Flow card example: Expression format](images/bll-time-browser.png)
-
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+![Logging action with a BLL date expression in its message](images/bll-time-browser.png)
 
 ## Other uses of BLL
 

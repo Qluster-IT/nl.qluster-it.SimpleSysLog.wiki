@@ -14,6 +14,4 @@ There are no arguments or output tokens. In file mode the app writes a fresh con
 
 Create a test Flow with this action, save it and run it once. Open [App settings](App-Settings): the old entries are gone and a new confirmation may be visible.
 
-![Simple (Sys) Log Flow card example: Example](images/log-cleanup-browser.png)
-
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+![Flow action for clearing all log entries](images/log-cleanup-browser.png)

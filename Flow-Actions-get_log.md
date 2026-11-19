@@ -19,6 +19,4 @@ For a reproducible daily Excel archive, follow [Archive the log to FTP](App-FTP-
 Connect this card's **Log** token to the receiving card's **File** argument,
 and run a test before scheduling. Protect the file: it may contain private data.
 
-![Simple (Sys) Log Flow card example: Archive the log to FTP](images/ftp-archive-browser.png)
-
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+![Flow that exports the log and sends the file to an FTP server](images/ftp-archive-browser.png)

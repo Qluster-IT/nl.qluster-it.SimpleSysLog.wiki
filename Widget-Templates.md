@@ -19,9 +19,9 @@ templates for other apps or widget families are not interchangeable.
 4. In the dashboard widget's settings, select the newly saved item under
    **Design**, **Theme**, or both. Check that the log still shows your entries.
 
-![The actual template import controls](images/twf-import-browser.png)
+![Template import controls](images/twf-import-browser.png)
 
-*The actual template import controls. Paste a TWF template here to review it; no template was imported.*
+*Paste a TWF template here and choose **Read template** to review it.*
 
 ## Create or share a template
 
@@ -39,23 +39,32 @@ templates for other apps or widget families are not interchangeable.
    wait for both images to upload. Copying just the TWF replaces the copied
    forum post; copy the post again before using the forum shortcut.
 
-![The actual template export controls](images/twf-export-browser.png)
+![Template export controls](images/twf-export-browser.png)
 
-*The actual template export controls. Select a saved custom design or theme first; built-in items must be copied before they can be exported.*
+*Select a saved custom design or theme before exporting; built-in items must be copied first.*
 
 ## Browse the Widget Exchange
 
 Open **Templates** inside the Templates screen. Search or sort the list, use
-favorites to keep track of a design you like, and toggle previews if you
-want a visual comparison. Use **Refresh** to reload community entries and
-open a template's source post for context. The app reads and validates
-templates from the [Simple (Sys) Log exchange topic](https://community.homey.app/t/162351).
+favorites to keep track of designs you like, and toggle previews for a visual
+comparison. The sort choices are **Newest**, **Oldest**, **Name**, **Likes**,
+and **Favorites**. Your selected order is saved and restored the next time you
+open the catalog; **Newest** is used when no saved order is available.
+
+Use **Refresh** to reload community entries and open a template's source post
+for context. The app reads and validates templates from the
+[Simple (Sys) Log exchange topic](https://community.homey.app/t/162351).
 An empty catalog can mean no valid templates have been posted; you can still
 export a TWF and import it directly. Follow the topic's posting guidance.
 
-![The actual community template catalog controls](images/twf-catalog-browser.png)
+When a template includes images, select an image to open it larger. Use the
+plus/minus buttons to zoom from 100% up to 500%; on touchscreens, pinch to zoom.
+On a computer, hold **Ctrl** while scrolling to zoom, then drag the enlarged
+image to pan. Select **Close image** to return to the catalog.
 
-*The actual community template catalog controls. The catalog was empty when captured.*
+![Community template catalog controls](images/twf-catalog-browser.png)
+
+*Search and sort the catalog, toggle previews, and select a template for details.*
 
 Next: [apply the saved design or theme](Log-Viewer#widget-settings) or
 [troubleshoot a failed import](Troubleshooting#a-template-will-not-import-or-copy).

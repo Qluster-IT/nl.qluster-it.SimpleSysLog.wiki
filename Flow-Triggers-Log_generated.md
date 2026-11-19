@@ -31,6 +31,4 @@ Missing metadata produces an empty name and ID `-1`. The current name mapping co
 
 Avoid writing an unfiltered log message from this trigger back to the log: it can trigger itself repeatedly.
 
-![Simple (Sys) Log Flow card example: Example](images/log-trigger-browser.png)
-
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+![Flow trigger for matching new log entries](images/log-trigger-browser.png)

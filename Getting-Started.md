@@ -18,9 +18,7 @@ viewer. The first entry below works in the basic view without BLL.
 4. Save and enable the Flow, then trigger it once.
 5. Open Simple (Sys) Log's app settings and look for `My first log entry`.
 
-![Simple (Sys) Log Flow card example: Example](images/first-log-browser.png)
-
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+![Flow action for adding the first message to the log](images/first-log-browser.png)
 
 To keep entries easy to find, use a consistent group name. The group is shown
 as the **App** value in the log viewer. If you also want severity and facility
@@ -35,9 +33,7 @@ metadata, choose an action that has those optional fields.
 4. Save the Flow, open the door to test it, and filter the settings view by
    `Entry` to find the entry.
 
-![Simple (Sys) Log Flow card example: Example](images/door-event-browser.png)
-
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+![Flow action for recording a door event](images/door-event-browser.png)
 
 ## Choose where the message goes
 
@@ -47,9 +43,7 @@ metadata, choose an action that has those optional fields.
 - **Grouped log:** use **Add Something to the Simple Log** and fill in the
   optional group, severity and facility fields.
 
-![Simple (Sys) Log Flow card example: Example](images/log-destinations-browser.png)
-
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+![Flow actions for choosing whether a message goes to the log, Timeline, or both](images/log-destinations-browser.png)
 
 The grouped Timeline-and-log action adds the group to both destinations. The
 app setting **Show group in Timeline** controls whether the group is prefixed
@@ -61,9 +55,7 @@ the **When** section. For example, filter it to group `Entry` and severity
 token. The trigger reacts to new entries; it does not replay entries that were
 already in the log.
 
-![Simple (Sys) Log Flow card example: Example](images/log-trigger-browser.png)
-
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+![Flow trigger for starting a Flow when a matching log entry is created](images/log-trigger-browser.png)
 
 ## Severity and category
 

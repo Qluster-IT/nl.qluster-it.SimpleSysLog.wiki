@@ -25,9 +25,9 @@ file-backed log.
    Android, and scroll the log. If needed, use more entries per page or leave
    paging off for a longer scroll within the newest entries.
 
-![The actual Android links controls in Simple (Sys) Log settings](images/android-web-widget-browser.png)
+![Android links controls in Simple (Sys) Log settings](images/android-web-widget-browser.png)
 
-*The actual Android links controls in Simple (Sys) Log settings. Create your widget link as described on this page; no link was reset.*
+*Android links controls used to create a Web widget link.*
 
 ## What the link remembers
 
@@ -56,9 +56,9 @@ Open the app's log grid, choose **Settings → General**, and find
 from each native source widget and update the corresponding Web widget address.
 If the link tile was already open, reopen or reload it before copying.
 
-![The actual Reset Android links control](images/android-reset-browser.png)
+![Reset Android links control](images/android-reset-browser.png)
 
-*The actual Reset Android links control. Resetting invalidates existing links; it was not pressed for this screenshot.*
+*Resetting invalidates all existing Android log-viewer links from this Homey.*
 
 Next: [check date, level and search behavior](Log-Viewer#filter-and-search) or
 [troubleshoot a Web widget link](Troubleshooting#the-android-web-widget-is-blank-or-its-link-is-invalid).

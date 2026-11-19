@@ -49,9 +49,9 @@ Text matching is case-insensitive and finds partial matches.
 Filters narrow the displayed page; they do not delete or change log entries.
 Clear a filter to show entries that it was hiding.
 
-![The actual log-viewer menu, including Settings, exports and column choices.](images/settings-grid-browser.png)
+![Log-viewer menu with Settings, export, and column choices](images/settings-grid-browser.png)
 
-*The actual log-viewer menu, including Settings, exports and column choices.*
+*The log-viewer menu includes Settings, export, and column choices.*
 
 ### Refresh and display
 
@@ -87,9 +87,9 @@ successful upload. If the file did not open, see [export troubleshooting](Troubl
 If a later Flow card needs a download address rather than file contents, use
 [Get log export URL](Flow-Actions-get_log_export_url).
 
-![The actual export filename settings and Include UTC in Excel option.](images/settings-export-browser.png)
+![Export filename settings and the Include UTC in Excel option](images/settings-export-browser.png)
 
-*The actual export filename settings and Include UTC in Excel option.*
+*Export filename settings and the Include UTC in Excel option.*
 
 ## Retention and Timeline
 
@@ -109,9 +109,7 @@ A full clear of the file-backed log writes a confirmation entry. Age-based
 cleanup can also add a note when it removes old logbooks. See
 [Flow actions](Flow-Actions) for manual cleanup.
 
-![The actual log-retention setting](images/settings-retention-browser.png)
-
-*The actual log-retention setting. No settings were changed or saved.*
+![Setting the number of days to keep log entries](images/settings-retention-browser.png)
 
 ## Widgets and Android links
 

@@ -14,6 +14,4 @@ This action has no output tokens. When **Show group in Timeline** is enabled, th
 
 Use a door sensor's **opened** trigger. In Then, add this grouped card with Message `Front door opened`, App/group `Entry`, Severity **Notice**, Facility **Device**. Save and open the door. The log shows the group and metadata; with the setting enabled the Timeline shows `[Entry] Front door opened`.
 
-![Simple (Sys) Log Flow card example: Example](images/log-destinations-browser.png)
-
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+![Flow action for adding a grouped message to the log and Timeline](images/log-destinations-browser.png)

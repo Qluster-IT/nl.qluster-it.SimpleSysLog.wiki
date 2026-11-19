@@ -14,6 +14,4 @@ Remove older log data by age.
 
 Create a test Flow with this action and Number `7`. Run it once, then inspect [App settings](App-Settings): daily files older than the retained period are gone. Use [automatic retention](App-Settings#retention-and-timeline) for recurring cleanup.
 
-![Simple (Sys) Log Flow card example: Example](images/log-cleanup-browser.png)
-
-*Actual Homey card examples, saved but disabled. They have not been run; follow this page for the full setup and connections.*
+![Flow action for clearing log entries older than a chosen age](images/log-cleanup-browser.png)

@@ -16,9 +16,9 @@ add the received entries to Simple (Sys) Log.
    want the received messages stored locally.
 4. Send a test message and check the log in the app settings.
 
-![The actual Syslog client and Syslog server choices in Homey](images/syslog-directions-browser.png)
+![Syslog client and server device options in Homey](images/syslog-directions-browser.png)
 
-*The actual Syslog client and Syslog server choices in Homey. Choose the role described on this page; no device was added.*
+*Syslog client and server devices send messages in opposite directions.*
 
 ## Settings
 

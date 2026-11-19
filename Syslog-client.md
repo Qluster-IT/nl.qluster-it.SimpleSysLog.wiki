@@ -35,9 +35,9 @@ explicit Flow action.
 4. Save the Flow and check the receiver's log. If local copying is enabled,
    also check Simple (Sys) Log's app settings.
 
-![The actual Syslog client and Syslog server choices in Homey](images/syslog-directions-browser.png)
+![Syslog client and server device options in Homey](images/syslog-directions-browser.png)
 
-*The actual Syslog client and Syslog server choices in Homey. Choose the role described on this page; no device was added.*
+*Syslog client and server devices send messages in opposite directions.*
 
 When a group is supplied, the client uses it as the Syslog application name for
 that message; otherwise it uses the configured **App name**. In RFC 5424 the
